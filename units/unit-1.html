@@ -13,10 +13,12 @@
   <nav class="navbar">
     <a href="../index.html" class="navbar-brand">EN Notes</a>
     <div class="nav-links-desktop">
-      <a href="../units/unit-1.html" class="nav-link active">Unit 1</a>
-      <a href="../units/unit-2.html" class="nav-link">Unit 2</a>
-      <a href="../units/unit-3.html" class="nav-link">Unit 3</a>
-      <a href="../units/unit-4.html" class="nav-link">Unit 4</a>
+      <a href="unit-1.html" class="nav-unit-btn" data-short="U1"><span>Unit 1</span></a>
+      <a href="unit-2.html" class="nav-unit-btn" data-short="U2"><span>Unit 2</span></a>
+      <a href="unit-3.html" class="nav-unit-btn" data-short="U3"><span>Unit 3</span></a>
+      <a href="unit-4.html" class="nav-unit-btn" data-short="U4"><span>Unit 4</span></a>
+      <a href="unit-5.html" class="nav-unit-btn" data-short="U5"><span>Unit 5</span></a>
+      <a href="night-before.html" class="nav-unit-btn" data-short="✓"><span>Checklist</span></a>
     </div>
   </nav>
 
@@ -31,7 +33,7 @@
     <a href="night-before.html" class="sidebar-link">Revision Checklist</a>
 
     <div class="sidebar-title">Resources</div>
-    <a href="../index.html" class="sidebar-link">Home</a>
+    <a href="../index.html" class="sidebar-link">Home Dashboard</a>
   </aside>
 
   <!-- MAIN CONTENT -->
@@ -40,208 +42,326 @@
       <h1 class="page-title">Vocabulary Building</h1>
       <div class="page-meta">
         <div class="meta-item">📚 Unit 1</div>
-        <div class="meta-item">7 Sections</div>
-        <div class="meta-item">⏱️ ~45 min read</div>
+        <div class="meta-item">⏱️ ~20 min read</div>
+        <div class="meta-item">🎯 7 Sections</div>
       </div>
     </div>
 
-    <div class="unit-header">
-      <div class="unit-badge">UNIT 1</div>
-      <div class="unit-name">Vocabulary Building</div>
+    <!-- Parchment quote card -->
+    <div class="parchment-card">
+      <div class="parchment-quote">"Words are, of course, the most powerful drug used by mankind."</div>
+      <div class="parchment-author">— Rudyard Kipling</div>
+    </div>
+
+    <!-- Definition Highlight -->
+    <div class="definition-card">
+      <div class="definition-title">Syllabus Focus: Vocabulary Building</div>
+      <p>Vocabulary building focuses on understanding word roots, modifying affixes, and the key morphological processes by which new words enter the English language. This unit forms the core foundation of direct linguistic clarity.</p>
     </div>
 
     <!-- 1. Word Formation -->
-    <div class="section">
-      <div class="section-title">1. Word Formation</div>
+    <section class="content-section" id="word-formation">
+      <h2 class="section-heading">1. Word Formation Methods</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">English vocabulary expands dynamically through four primary morphological methods:</p>
       
-      <div class="section" style="margin-bottom:1rem">
-        <div style="font-weight:700;color:var(--text);margin-bottom:8px">A. Compounding</div>
-        <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">Two or more words are combined to form a single new word.</div>
-        <div class="table-wrap">
-          <table>
-            <tr><th>Type</th><th>Compound Word</th><th>Components</th></tr>
-            <tr><td>Noun + Noun</td><td>Football</td><td>Foot + Ball</td></tr>
-            <tr><td>Adj + Noun</td><td>Blackboard</td><td>Black + Board</td></tr>
-            <tr><td>Verb + Noun</td><td>Swimming Pool</td><td>Swim + Pool</td></tr>
-            <tr><td>Noun + Noun</td><td>Toothpaste</td><td>Tooth + Paste</td></tr>
-            <tr><td>Adj + Noun</td><td>Smartphone</td><td>Smart + Phone</td></tr>
-          </table>
+      <div class="step-list">
+        <!-- Compounding -->
+        <div class="step-item">
+          <div class="step-num">A</div>
+          <div class="step-content">
+            <div class="step-title">Compounding</div>
+            <div class="step-desc" style="margin-bottom: 8px;">Two or more independent root words combine to form a single new word with a distinct semantic meaning.</div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Combination Type</th><th>Components</th><th>Resulting Word</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Noun + Noun</td><td>Foot + Ball</td><td><strong>Football</strong></td></tr>
+                  <tr><td>Adjective + Noun</td><td>Black + Board</td><td><strong>Blackboard</strong></td></tr>
+                  <tr><td>Verb + Noun</td><td>Swim + Pool</td><td><strong>Swimming Pool</strong></td></tr>
+                  <tr><td>Noun + Noun</td><td>Tooth + Paste</td><td><strong>Toothpaste</strong></td></tr>
+                  <tr><td>Adjective + Noun</td><td>Smart + Phone</td><td><strong>Smartphone</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
-      </div>
 
-      <div class="section" style="margin-bottom:1rem">
-        <div style="font-weight:700;color:var(--text);margin-bottom:8px">B. Back Formation</div>
-        <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">A new word is created by removing a prefix or suffix from an existing word.</div>
-        <div class="table-wrap">
-          <table>
-            <tr><th>Original Word</th><th>Back-Formed Word</th></tr>
-            <tr><td>Editor</td><td>Edit</td></tr>
-            <tr><td>Donation</td><td>Donate</td></tr>
-            <tr><td>Television</td><td>Televise</td></tr>
-            <tr><td>Burglar</td><td>Burgle</td></tr>
-          </table>
+        <!-- Back Formation -->
+        <div class="step-item">
+          <div class="step-num">B</div>
+          <div class="step-content">
+            <div class="step-title">Back Formation</div>
+            <div class="step-desc" style="margin-bottom: 8px;">A new word (usually a verb) is created by removing a real or imagined affix from an existing word (usually a noun).</div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Original Word</th><th>Process</th><th>Back-Formed Word</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Editor (Noun)</td><td>Remove "-or"</td><td><strong>Edit</strong> (Verb)</td></tr>
+                  <tr><td>Donation (Noun)</td><td>Remove "-ion"</td><td><strong>Donate</strong> (Verb)</td></tr>
+                  <tr><td>Television (Noun)</td><td>Remove "-ion"</td><td><strong>Televise</strong> (Verb)</td></tr>
+                  <tr><td>Burglar (Noun)</td><td>Remove "-ar"</td><td><strong>Burgle</strong> (Verb)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
-      </div>
 
-      <div class="section" style="margin-bottom:1rem">
-        <div style="font-weight:700;color:var(--text);margin-bottom:8px">C. Clipping</div>
-        <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">A longer word is shortened / clipped to create a new word.</div>
-        <div class="table-wrap">
-          <table>
-            <tr><th>Full Word</th><th>Clipped Word</th></tr>
-            <tr><td>Advertisement</td><td>Ad</td></tr>
-            <tr><td>Laboratory</td><td>Lab</td></tr>
-            <tr><td>Examination</td><td>Exam</td></tr>
-            <tr><td>Influenza</td><td>Flu</td></tr>
-            <tr><td>Telephone</td><td>Phone</td></tr>
-          </table>
+        <!-- Clipping -->
+        <div class="step-item">
+          <div class="step-num">C</div>
+          <div class="step-content">
+            <div class="step-title">Clipping</div>
+            <div class="step-desc" style="margin-bottom: 8px;">Shortening a longer word to a single, smaller syllable without changing its original meaning.</div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Full Word</th><th>Clipped Syllable</th><th>Common Word</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Advertisement</td><td>Front clipped</td><td><strong>Ad</strong></td></tr>
+                  <tr><td>Laboratory</td><td>Front clipped</td><td><strong>Lab</strong></td></tr>
+                  <tr><td>Examination</td><td>Front clipped</td><td><strong>Exam</strong></td></tr>
+                  <tr><td>Influenza</td><td>Middle kept</td><td><strong>Flu</strong></td></tr>
+                  <tr><td>Telephone</td><td>Back kept</td><td><strong>Phone</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
-      </div>
 
-      <div class="section">
-        <div style="font-weight:700;color:var(--text);margin-bottom:8px">D. Blending</div>
-        <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">Parts of two words are merged to form a blend (portmanteau).</div>
-        <div class="table-wrap">
-          <table>
-            <tr><th>Source Words</th><th>Blend</th></tr>
-            <tr><td>Breakfast + Lunch</td><td>Brunch</td></tr>
-            <tr><td>Smoke + Fog</td><td>Smog</td></tr>
-            <tr><td>Motor + Hotel</td><td>Motel</td></tr>
-            <tr><td>Information + Entertainment</td><td>Infotainment</td></tr>
-            <tr><td>Web + Seminar</td><td>Webinar</td></tr>
-          </table>
+        <!-- Blending -->
+        <div class="step-item">
+          <div class="step-num">D</div>
+          <div class="step-content">
+            <div class="step-title">Blending</div>
+            <div class="step-desc" style="margin-bottom: 8px;">Merging parts of two separate words together to form a hybrid word (a portmanteau) representing a mix of both concepts.</div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>First Element</th><th>Second Element</th><th>Blend Word</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Break-fast</td><td>L-unch</td><td><strong>Brunch</strong></td></tr>
+                  <tr><td>Smo-ke</td><td>F-og</td><td><strong>Smog</strong></td></tr>
+                  <tr><td>Motor</td><td>Ho-tel</td><td><strong>Motel</strong></td></tr>
+                  <tr><td>Information</td><td>Enter-tainment</td><td><strong>Infotainment</strong></td></tr>
+                  <tr><td>Web</td><td>Sem-inar</td><td><strong>Webinar</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
 
     <!-- 2. Root Words -->
-    <div class="section">
-      <div class="section-title">2. Root Words (Greek &amp; Latin)</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">Many English words derive from Greek and Latin roots. Knowing roots helps decode unfamiliar words.</div>
+    <section class="content-section" id="roots">
+      <h2 class="section-heading">2. Root Words (Greek &amp; Latin)</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Decoding roots helps break down the context of advanced academic terminology. Study these high-yield roots:</p>
+      
       <div class="table-wrap">
         <table>
-          <tr><th>Root</th><th>Meaning</th><th>Examples</th></tr>
-          <tr><td>Bio</td><td>Life</td><td>Biology, Biodiversity, Biography</td></tr>
-          <tr><td>Geo</td><td>Earth</td><td>Geography, Geology, Geometry</td></tr>
-          <tr><td>Tele</td><td>Far</td><td>Telephone, Television, Telescope</td></tr>
-          <tr><td>Aqua</td><td>Water</td><td>Aquarium, Aquatic, Aqueduct</td></tr>
-          <tr><td>Chron</td><td>Time</td><td>Chronology, Chronological, Synchronize</td></tr>
-          <tr><td>Graph</td><td>Write</td><td>Autograph, Biography, Photograph</td></tr>
+          <thead>
+            <tr><th>Origin Root</th><th>Meaning</th><th>Academic Examples</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Bio</strong> (Greek)</td><td>Life</td><td>Biology, Biodiversity, Biography, Biosphere</td></tr>
+            <tr><td><strong>Geo</strong> (Greek)</td><td>Earth</td><td>Geography, Geology, Geometry, Geothermal</td></tr>
+            <tr><td><strong>Tele</strong> (Greek)</td><td>Far / Distance</td><td>Telephone, Television, Telescope, Telepathy</td></tr>
+            <tr><td><strong>Aqua</strong> (Latin)</td><td>Water</td><td>Aquarium, Aquatic, Aqueduct, Aquifer</td></tr>
+            <tr><td><strong>Chron</strong> (Greek)</td><td>Time</td><td>Chronology, Chronological, Synchronize, Chronic</td></tr>
+            <tr><td><strong>Graph</strong> (Greek)</td><td>Write / Record</td><td>Autograph, Biography, Photograph, Paragraph</td></tr>
+          </tbody>
         </table>
       </div>
-    </div>
+    </section>
 
-    <!-- 3. Prefixes -->
-    <div class="section">
-      <div class="section-title">3. Prefixes</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">A prefix is added BEFORE a root word to change or add to its meaning.</div>
+    <!-- 3. Prefixes & Suffixes -->
+    <section class="content-section" id="prefixes-suffixes">
+      <h2 class="section-heading">3. Prefixes &amp; Suffixes (Affixation)</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Affixation modifies a root's lexical class or orientation. Prefixes add contextual polarity, while suffixes adjust syntactic classes.</p>
+      
+      <div class="table-wrap">
+        <h4 style="margin: 10px 18px 4px; font-family: 'Inter', sans-serif; font-size:14px; text-transform:uppercase; color: var(--accent-gold);">Prefixes — Added before root</h4>
+        <table>
+          <thead>
+            <tr><th>Prefix</th><th>Conceptual Meaning</th><th>Modified Examples</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Un-</strong></td><td>Negation / Not</td><td>Unhappy, Unkind, Unknown, Unstable</td></tr>
+            <tr><td><strong>Re-</strong></td><td>Repetition / Again</td><td>Rewrite, Return, Rebuild, Recalibrate</td></tr>
+            <tr><td><strong>Dis-</strong></td><td>Opposite / Separation</td><td>Disagree, Dislike, Disconnect, Disqualify</td></tr>
+            <tr><td><strong>Mis-</strong></td><td>Error / Wrong</td><td>Misunderstand, Mislead, Misuse, Miscalculate</td></tr>
+            <tr><td><strong>Anti-</strong></td><td>Opposing / Against</td><td>Antibiotic, Antisocial, Antivirus, Antidote</td></tr>
+            <tr><td><strong>Inter-</strong></td><td>Intersection / Between</td><td>International, Interact, Interpret, Interstellar</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap" style="margin-top: 20px;">
+        <h4 style="margin: 10px 18px 4px; font-family: 'Inter', sans-serif; font-size:14px; text-transform:uppercase; color: var(--accent-emerald);">Suffixes — Added after root</h4>
+        <table>
+          <thead>
+            <tr><th>Suffix</th><th>Lexical Transition</th><th>Examples</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>-ness</strong></td><td>Adjective → Noun (State of)</td><td>Happiness, Darkness, Kindness, Coldness</td></tr>
+            <tr><td><strong>-ment</strong></td><td>Verb → Noun (Result/Action)</td><td>Development, Enjoyment, Movement, Alignment</td></tr>
+            <tr><td><strong>-tion</strong></td><td>Verb → Noun (Process)</td><td>Education, Celebration, Communication, Innovation</td></tr>
+            <tr><td><strong>-able</strong></td><td>Noun/Verb → Adjective (Capable)</td><td>Comfortable, Readable, Believable, Adaptable</td></tr>
+            <tr><td><strong>-ly</strong></td><td>Adjective → Adverb (Manner)</td><td>Quickly, Slowly, Happily, Precisely</td></tr>
+            <tr><td><strong>-ful</strong></td><td>Noun → Adjective (Full of)</td><td>Helpful, Wonderful, Careful, Peaceful</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4. Vocabulary Builder (Synonyms & Antonyms) -->
+    <section class="content-section" id="vocab-builder">
+      <h2 class="section-heading">4. Vocabulary Builder</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Master these essential, high-tier words for precise academic communication.</p>
+      
+      <div class="vocab-list">
+        <!-- Word 1 -->
+        <div class="vocab-card">
+          <div class="vocab-word-row">
+            <span class="vocab-word">Acumen</span>
+            <span class="vocab-pronunciation">/ˈækjəmən/</span>
+          </div>
+          <div class="vocab-meaning">
+            <strong>Meaning:</strong> The ability to make good judgments and take quick, clever decisions, especially in a particular domain.
+          </div>
+          <div class="vocab-syn-ant">
+            <div><strong>Synonyms:</strong> Shrewdness, sharpness, insight, intelligence</div>
+            <div><strong>Antonyms:</strong> Ignorance, stupidity, obtuseness, insensitivity</div>
+          </div>
+          <div class="vocab-example">
+            "Her sharp business acumen allowed her to navigate the complex corporate restructure successfully."
+          </div>
+        </div>
+
+        <!-- Word 2 -->
+        <div class="vocab-card">
+          <div class="vocab-word-row">
+            <span class="vocab-word">Brevity</span>
+            <span class="vocab-pronunciation">/ˈbrɛvɪti/</span>
+          </div>
+          <div class="vocab-meaning">
+            <strong>Meaning:</strong> Concise and exact use of words in writing or speech; shortness of duration.
+          </div>
+          <div class="vocab-syn-ant">
+            <div><strong>Synonyms:</strong> Conciseness, succinctness, shortness, economy</div>
+            <div><strong>Antonyms:</strong> Verbosity, wordiness, prolixity, redundancy</div>
+          </div>
+          <div class="vocab-example">
+            "Brevity is the soul of wit, and it is crucial when drafting a précis under tight exam word limits."
+          </div>
+        </div>
+
+        <!-- Word 3 -->
+        <div class="vocab-card">
+          <div class="vocab-word-row">
+            <span class="vocab-word">Cognizant</span>
+            <span class="vocab-pronunciation">/ˈkɒɡnɪz(ə)nt/</span>
+          </div>
+          <div class="vocab-meaning">
+            <strong>Meaning:</strong> Having knowledge or being fully aware of something.
+          </div>
+          <div class="vocab-syn-ant">
+            <div><strong>Synonyms:</strong> Aware, mindful, conscious, informed</div>
+            <div><strong>Antonyms:</strong> Unaware, oblivious, ignorant, heedless</div>
+          </div>
+          <div class="vocab-example">
+            "Engineers must remain cognizant of safety procedures during system diagnostic updates."
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Acronyms -->
+    <section class="content-section" id="acronyms">
+      <h2 class="section-heading">5. Common Acronyms</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Acronyms are abbreviations formed from the initial letters of other words and pronounced as a word.</p>
+      
       <div class="table-wrap">
         <table>
-          <tr><th>Prefix</th><th>Meaning</th><th>Examples</th></tr>
-          <tr><td>Un-</td><td>Not</td><td>Unhappy, Unkind, Unknown</td></tr>
-          <tr><td>Re-</td><td>Again</td><td>Rewrite, Return, Rebuild</td></tr>
-          <tr><td>Dis-</td><td>Opposite</td><td>Disagree, Dislike, Disconnect</td></tr>
-          <tr><td>Mis-</td><td>Wrong</td><td>Misunderstand, Mislead, Misuse</td></tr>
-          <tr><td>Anti-</td><td>Against</td><td>Antibiotic, Antisocial, Antivirus</td></tr>
-          <tr><td>Inter-</td><td>Between</td><td>International, Interact, Interpret</td></tr>
-          <tr><td>Pre-</td><td>Before</td><td>Preview, Prepare, Prevent</td></tr>
-          <tr><td>Over-</td><td>Too much</td><td>Overload, Overflow, Overwork</td></tr>
+          <thead>
+            <tr><th>Acronym</th><th>Complete Phrase</th><th>Contextual Domain</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>NASA</strong></td><td>National Aeronautics and Space Administration</td><td>Space Exploration</td></tr>
+            <tr><td><strong>ISRO</strong></td><td>Indian Space Research Organisation</td><td>Space &amp; Satellite</td></tr>
+            <tr><td><strong>ATM</strong></td><td>Automated Teller Machine</td><td>Banking &amp; Commerce</td></tr>
+            <tr><td><strong>Wi-Fi</strong></td><td>Wireless Fidelity</td><td>Telecommunications</td></tr>
+            <tr><td><strong>PIN</strong></td><td>Personal Identification Number</td><td>Security Verification</td></tr>
+            <tr><td><strong>CPU</strong></td><td>Central Processing Unit</td><td>Computer Hardware</td></tr>
+            <tr><td><strong>RAM</strong></td><td>Random Access Memory</td><td>Computing &amp; Speed</td></tr>
+          </tbody>
         </table>
       </div>
-    </div>
+    </section>
 
-    <!-- 4. Suffixes -->
-    <div class="section">
-      <div class="section-title">4. Suffixes</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">A suffix is added AFTER a root word, often changing its grammatical function.</div>
-      <div class="table-wrap">
-        <table>
-          <tr><th>Suffix</th><th>Examples</th></tr>
-          <tr><td>-ness</td><td>Happiness, Darkness, Kindness</td></tr>
-          <tr><td>-ment</td><td>Development, Enjoyment, Movement</td></tr>
-          <tr><td>-tion</td><td>Education, Celebration, Communication</td></tr>
-          <tr><td>-able</td><td>Comfortable, Readable, Believable</td></tr>
-          <tr><td>-ly</td><td>Quickly, Slowly, Happily</td></tr>
-          <tr><td>-ful</td><td>Helpful, Wonderful, Careful</td></tr>
-          <tr><td>-less</td><td>Careless, Hopeless, Meaningless</td></tr>
-          <tr><td>-er</td><td>Teacher, Writer, Runner</td></tr>
-        </table>
-      </div>
-    </div>
+    <!-- 6. Practice Questions Accordions -->
+    <section class="content-section practice-section" id="practice">
+      <h2 class="section-heading">Practice Questions</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Interactive practice problems to lock in your vocabulary comprehension.</p>
+      
+      <!-- Accordion 1 -->
+      <details class="accordion-item">
+        <summary class="accordion-summary">Exercise 1: Identify Word Formation Methods</summary>
+        <div class="accordion-content">
+          State which word formation process (Compounding, Back-formation, Clipping, or Blending) applies to the following:
+          <ol style="margin-left: 20px; margin-top: 10px; line-height: 2;">
+            <li><strong>Fax</strong> — <span class="correct">Clipping</span> (from facsimile)</li>
+            <li><strong>Motel</strong> — <span class="correct">Blending</span> (from motor + hotel)</li>
+            <li><strong>Smartphone</strong> — <span class="correct">Compounding</span> (smart + phone)</li>
+            <li><strong>Sightsee</strong> — <span class="correct">Back-formation</span> (from sightseer/sightseeing)</li>
+          </ol>
+        </div>
+      </details>
 
-    <!-- 5. Synonyms -->
-    <div class="section">
-      <div class="section-title">5. Synonyms</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">Words with similar meanings. Expand your vocabulary by learning synonyms.</div>
-      <div class="table-wrap">
-        <table>
-          <tr><th>Word</th><th>Synonyms</th></tr>
-          <tr><td>Big</td><td>Large / Enormous</td></tr>
-          <tr><td>Small</td><td>Tiny / Minute</td></tr>
-          <tr><td>Happy</td><td>Joyful / Elated</td></tr>
-          <tr><td>Quick</td><td>Fast / Swift</td></tr>
-          <tr><td>Begin</td><td>Start / Commence</td></tr>
-          <tr><td>End</td><td>Conclude / Terminate</td></tr>
-        </table>
-      </div>
-    </div>
+      <!-- Accordion 2 -->
+      <details class="accordion-item">
+        <summary class="accordion-summary">Exercise 2: Decode the Roots</summary>
+        <div class="accordion-content">
+          Break down the meaning of the words below based on their roots:
+          <ul style="margin-left: 20px; margin-top: 10px; line-height: 2;">
+            <li><strong>Chronometer:</strong> <span class="correct">Chron (Time) + Meter (Measure)</span> = A precise device for measuring time.</li>
+            <li><strong>Aqueduct:</strong> <span class="correct">Aqua (Water) + Duct (Channel)</span> = A structure carrying water.</li>
+            <li><strong>Graphology:</strong> <span class="correct">Graph (Write) + Ology (Study)</span> = The study of handwriting.</li>
+          </ul>
+        </div>
+      </details>
 
-    <!-- 6. Antonyms -->
-    <div class="section">
-      <div class="section-title">6. Antonyms</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">Words with opposite meanings.</div>
-      <div class="table-wrap">
-        <table>
-          <tr><th>Word</th><th>Antonym</th></tr>
-          <tr><td>Hot</td><td>Cold</td></tr>
-          <tr><td>Accept</td><td>Reject</td></tr>
-          <tr><td>Success</td><td>Failure</td></tr>
-          <tr><td>Increase</td><td>Decrease</td></tr>
-          <tr><td>Ancient</td><td>Modern</td></tr>
-          <tr><td>Courage</td><td>Cowardice</td></tr>
-        </table>
-      </div>
-    </div>
-
-    <!-- 7. Acronyms -->
-    <div class="section">
-      <div class="section-title">7. Acronyms</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">Acronyms are words formed from the first letters of a group of words.</div>
-      <div class="table-wrap">
-        <table>
-          <tr><th>Acronym</th><th>Full Form</th><th>Context</th></tr>
-          <tr><td>NASA</td><td>National Aeronautics and Space Administration</td><td>Space agency</td></tr>
-          <tr><td>ISRO</td><td>Indian Space Research Organisation</td><td>India's space body</td></tr>
-          <tr><td>ATM</td><td>Automated Teller Machine</td><td>Cash dispenser</td></tr>
-          <tr><td>Wi-Fi</td><td>Wireless Fidelity</td><td>Wireless network</td></tr>
-          <tr><td>PIN</td><td>Personal Identification Number</td><td>Security code</td></tr>
-          <tr><td>CPU</td><td>Central Processing Unit</td><td>Computer brain</td></tr>
-          <tr><td>RAM</td><td>Random Access Memory</td><td>Temp. memory</td></tr>
-        </table>
-      </div>
-    </div>
-
-    </div>
+      <!-- Accordion 3 -->
+      <details class="accordion-item">
+        <summary class="accordion-summary">Exercise 3: Synonyms and Antonyms Test</summary>
+        <div class="accordion-content">
+          Match the correct vocabulary pairing:
+          <ul style="margin-left: 20px; margin-top: 10px; line-height: 2;">
+            <li>What is the correct antonym of <strong>Brevity</strong>? <br> <span class="correct">Verbosity / Prolixity</span> (Wordiness).</li>
+            <li>What is a close synonym of <strong>Acumen</strong>? <br> <span class="correct">Shrewdness / Discernment</span> (Sharp insight).</li>
+          </ul>
+        </div>
+      </details>
+    </section>
+  </main>
 
   <!-- TOC SIDEBAR (Desktop) -->
   <aside class="toc-sidebar">
     <div class="toc-title">Contents</div>
-    <a href="#word-formation" class="toc-link">Word Formation</a>
-    <a href="#roots" class="toc-link">Root Words</a>
-    <a href="#prefixes" class="toc-link">Prefixes</a>
-    <a href="#suffixes" class="toc-link">Suffixes</a>
-    <a href="#synonyms" class="toc-link">Synonyms</a>
-    <a href="#antonyms" class="toc-link">Antonyms</a>
-    <a href="#acronyms" class="toc-link">Acronyms</a>
+    <a href="#word-formation" class="toc-link">1. Word Formation</a>
+    <a href="#roots" class="toc-link">2. Root Words</a>
+    <a href="#prefixes-suffixes" class="toc-link">3. Affixation</a>
+    <a href="#vocab-builder" class="toc-link">4. Vocab Builder</a>
+    <a href="#acronyms" class="toc-link">5. Acronyms</a>
+    <a href="#practice" class="toc-link">6. Practice Zone</a>
   </aside>
 
-  <script>
-    // Progress Bar
-    window.addEventListener('scroll', () => {
-      const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const scrolled = (window.scrollY / scrollHeight) * 100;
-      document.getElementById('progressBar').style.width = scrolled + '%';
-    });
-  </script>
+  <script src="../assets/js/premium.js"></script>
 </body>
 </html>

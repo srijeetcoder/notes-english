@@ -13,9 +13,12 @@
   <nav class="navbar">
     <a href="../index.html" class="navbar-brand">EN Notes</a>
     <div class="nav-links-desktop">
-      <a href="../units/unit-4.html" class="nav-link">Unit 4</a>
-      <a href="../units/unit-5.html" class="nav-link">Unit 5</a>
-      <a href="../units/night-before.html" class="nav-link active">Checklist</a>
+      <a href="unit-1.html" class="nav-unit-btn" data-short="U1"><span>Unit 1</span></a>
+      <a href="unit-2.html" class="nav-unit-btn" data-short="U2"><span>Unit 2</span></a>
+      <a href="unit-3.html" class="nav-unit-btn" data-short="U3"><span>Unit 3</span></a>
+      <a href="unit-4.html" class="nav-unit-btn" data-short="U4"><span>Unit 4</span></a>
+      <a href="unit-5.html" class="nav-unit-btn" data-short="U5"><span>Unit 5</span></a>
+      <a href="night-before.html" class="nav-unit-btn" data-short="✓"><span>Checklist</span></a>
     </div>
   </nav>
 
@@ -30,112 +33,245 @@
     <a href="night-before.html" class="sidebar-link active">Revision Checklist</a>
 
     <div class="sidebar-title">Resources</div>
-    <a href="../index.html" class="sidebar-link">Home</a>
+    <a href="../index.html" class="sidebar-link">Home Dashboard</a>
   </aside>
 
   <!-- MAIN CONTENT -->
   <main class="main-content">
     <div class="page-header">
-      <h1 class="page-title">Revision Checklist</h1>
+      <h1 class="page-title" id="checklistProgressTitle">Revision Checklist</h1>
       <div class="page-meta">
-        <div class="meta-item">✅ Final Review</div>
-        <div class="meta-item">24 Topics</div>
+        <div class="meta-item">✓ 24 Items</div>
         <div class="meta-item">⏱️ ~15 min check</div>
+        <div class="meta-item">✨ Interactive Saved Progress</div>
       </div>
     </div>
 
+    <!-- Parchment quote card -->
+    <div class="parchment-card">
+      <div class="parchment-quote">"Success is the sum of small efforts, repeated day in and day out."</div>
+      <div class="parchment-author">— Robert Collier</div>
+    </div>
+
+    <!-- Unit Header -->
     <div class="unit-header">
       <div class="unit-badge purple">NIGHT BEFORE</div>
-      <div class="unit-name">Last-Minute Revision Checklist</div>
+      <div class="unit-name">Last-Minute Syllabus Checkoff</div>
     </div>
 
-    <div class="highlight-bar" style="margin-bottom:12px">
-      <div style="font-weight:700;color:var(--text);margin-bottom:8px">✓ Check All Topics Before Exam Day</div>
-      <div style="font-size:13px;color:var(--subtle)">Print this list. Tick each topic after revising. This ensures complete coverage of the syllabus.</div>
+    <div class="highlight-bar" style="margin-bottom: 24px;">
+      <div class="hl-title">Tick every topic before you sleep on Wednesday night ✓</div>
+      <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.6;">Ensure total coverage of the MAKAUT HM-HU201 syllabus. Clicking checkboxes automatically saves your state so you can track your progress dynamically.</p>
     </div>
 
-    <div class="section">
-      <div class="section-title">Unit 1 — Vocabulary Building</div>
-      <ul class="checklist" style="color:var(--text);margin-left:16px;line-height:1.8">
-        <li style="margin-bottom:8px">☐ Word Formation — All 4 methods (Compounding, Back-formation, Clipping, Blending)</li>
-        <li style="margin-bottom:8px">☐ Root Words — Bio, Geo, Tele, Aqua, Chron, Graph with examples</li>
-        <li style="margin-bottom:8px">☐ Prefixes — Un-, Re-, Dis-, Mis-, Anti-, Inter-, Pre-, Over- meanings and examples</li>
-        <li style="margin-bottom:8px">☐ Suffixes — -ness, -ment, -tion, -able, -ly, -ful, -less, -er with examples</li>
-        <li style="margin-bottom:8px">☐ Synonyms &amp; Antonyms — At least 6 pairs for each</li>
-        <li style="margin-bottom:8px">☐ Acronyms — Full forms and contexts (NASA, ISRO, ATM, WiFi, PIN, CPU, RAM)</li>
-      </ul>
-    </div>
+    <!-- Unit 1 Checklist -->
+    <section class="content-section">
+      <h2 class="section-heading">Unit 1 — Vocabulary Building</h2>
+      <div class="checklist-container">
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Word formation: Compounding (Noun+Noun, Adj+Noun)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Word formation: Back-formation (Editor → Edit)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Word formation: Clipping (Front/Back/Middle clippings)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Word formation: Blending (Smog, Brunch, Motel)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Greek &amp; Latin root meanings (Bio, Geo, Tele, Aqua, Chron, Graph)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Prefixes &amp; Suffixes (Un-, Re-, Dis-, -ness, -ment, -tion)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Vocabulary synonyms &amp; antonyms (Acumen, Brevity, Cognizant)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Acronyms: Full phrases &amp; domains (NASA, ISRO, Wi-Fi, ATM)</span>
+        </label>
+      </div>
+    </section>
 
-    <div class="section">
-      <div class="section-title">Unit 2 — Basic Writing Skills</div>
-      <ul class="checklist" style="color:var(--text);margin-left:16px;line-height:1.8">
-        <li style="margin-bottom:8px">☐ Sentence Types — Simple, Compound, Complex with clear examples</li>
-        <li style="margin-bottom:8px">☐ FANBOYS Rule — All 7 coordinating conjunctions (For, And, Nor, But, Or, Yet, So)</li>
-        <li style="margin-bottom:8px">☐ Phrases vs. Clauses — Definitions and ability to distinguish</li>
-        <li style="margin-bottom:8px">☐ Active &amp; Passive Voice — Formula and 3 transformation examples</li>
-        <li style="margin-bottom:8px">☐ Direct &amp; Indirect Narration — Tense shifts, time/place changes, and 3 examples</li>
-        <li style="margin-bottom:8px">☐ Punctuation Marks — Purpose and usage of all 7 marks</li>
-        <li style="margin-bottom:8px">☐ Coherence &amp; Cohesion — Difference and how to apply in writing</li>
-        <li style="margin-bottom:8px">☐ Precise Writing — Wordy vs. precise alternatives</li>
-        <li style="margin-bottom:8px">☐ Sentence Transformations — Simple→Compound, Compound→Complex, Active→Passive, Direct→Indirect</li>
-      </ul>
-    </div>
+    <!-- Unit 2 Checklist -->
+    <section class="content-section">
+      <h2 class="section-heading">Unit 2 — Writing Skills</h2>
+      <div class="checklist-container">
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Three sentence architectures (Simple, Compound, Complex)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">FANBOYS coordinating conjunctions rule</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Active vs. Passive voice structural transformations</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Direct vs. Indirect narration shifts (Tenses, pronouns, time limits)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Seven punctuation marks usage rules (Colons, apostrophes, commas)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Difference between Coherence (logic) and Cohesion (linkage)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Precise writing: Eliminating wordiness (At this point → Now)</span>
+        </label>
+      </div>
+    </section>
 
-    <div class="section">
-      <div class="section-title">Unit 3 — Common Errors</div>
-      <ul class="checklist" style="color:var(--text);margin-left:16px;line-height:1.8">
-        <li style="margin-bottom:8px">☐ Subject-Verb Agreement — Collective nouns and plural subjects; 4 examples</li>
-        <li style="margin-bottom:8px">☐ Noun-Pronoun Agreement — Gender and number agreement errors</li>
-        <li style="margin-bottom:8px">☐ Misplaced Modifiers — How to identify and correct</li>
-        <li style="margin-bottom:8px">☐ Articles (A/An/The) — Vowel vs. consonant sound distinction</li>
-        <li style="margin-bottom:8px">☐ Important Prepositions — All 12 with usage and examples (At, In, On, For, During, After, Before, Between, Among, Of, About, From)</li>
-        <li style="margin-bottom:8px">☐ Redundancy — 5 examples of redundant phrases and precise alternatives</li>
-        <li style="margin-bottom:8px">☐ Clichés — Overused expressions to avoid in formal writing</li>
-      </ul>
-    </div>
+    <!-- Unit 3 Checklist -->
+    <section class="content-section">
+      <h2 class="section-heading">Unit 3 — Common Errors</h2>
+      <div class="checklist-container">
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Subject-Verb Agreement: Collective nouns (team, group)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Subject-Verb Agreement: Neither/nor closer subject agreement</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Misplaced modifier repairs (Dangling clauses)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Phonetic Article choice rules (An hour, a university)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Important prepositions usage boundary rules (Between, Among, At, In)</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Elimination of redundant phrases (Repeat again, free gift)</span>
+        </label>
+      </div>
+    </section>
 
-    <div class="section">
-      <div class="section-title">Unit 4 — Sensible Writing</div>
-      <ul class="checklist" style="color:var(--text);margin-left:16px;line-height:1.8">
-        <li style="margin-bottom:8px">☐ Four Writing Modes — Describing, Defining, Classifying, Giving Examples with distinct purposes</li>
-        <li style="margin-bottom:8px">☐ Introduction Structure — Hook, Context, Thesis; 40–50 word guideline</li>
-        <li style="margin-bottom:8px">☐ Conclusion Structure — Restatement, Summary, Broader Impact, Call to Action; 30–40 word guideline</li>
-      </ul>
-    </div>
+    <!-- Unit 4 & 5 Checklist -->
+    <section class="content-section">
+      <h2 class="section-heading">Units 4 &amp; 5 — Writing Formats &amp; Sensible Writing</h2>
+      <div class="checklist-container">
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Four writing modes: Describing, Defining, Classifying, Illustrating</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Essay structures: Hook, Thesis opening, restatement closing</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Précis writing rules: Objective, third-person, 1/3 word count limit</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Business Letter &amp; Cover Letter 8-part layouts</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">CV/Résumé 8-section layout structures</span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="checklist-checkbox">
+          <span class="checklist-text">Professional Email fields and greeting boundaries</span>
+        </label>
+      </div>
+    </section>
 
-    <div class="section">
-      <div class="section-title">Unit 5 — Writing Practice & Formats</div>
-      <ul class="checklist" style="color:var(--text);margin-left:16px;line-height:1.8">
-        <li style="margin-bottom:8px">☐ Comprehension — 4-step reading strategy (Preview, Read Actively, Identify, Summarize)</li>
-        <li style="margin-bottom:8px">☐ Précis Writing — 7 rules and ability to condense passage to 1/3 length</li>
-        <li style="margin-bottom:8px">☐ Essay Writing (10 Marks) — 5-paragraph structure with word counts (Intro 40–50, Body Para 1 60–80, Body Para 2 60–80, Body Para 3 40–60, Conclusion 30–40; Total 250–400)</li>
-        <li style="margin-bottom:8px">☐ Business Letter — 8 parts in correct order (Sender's Address, Date, Receiver's Address, Salutation, Subject, Body, Closing, Signature)</li>
-        <li style="margin-bottom:8px">☐ Cover Letter — 5 sections (Header, Date &amp; Employer Info, Opening, Middle, Closing)</li>
-        <li style="margin-bottom:8px">☐ CV/Résumé — 8 sections (Personal Info, Professional Summary, Core Competencies, Experience, Education, Certifications, Projects, Languages)</li>
-        <li style="margin-bottom:8px">☐ Email Format — 7 fields (To, CC/BCC, Subject, Greeting, Body, Closing, Signature)</li>
-      </ul>
+    <!-- Final Study Tip -->
+    <div class="highlight-bar purple" style="margin-top: 20px; padding: 20px;">
+      <div class="hl-title purple">★ Final Exam Tip</div>
+      <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.6;">Attempt a previous-year paper under timed exam conditions (3 hours). This builds pacing confidence and reinforces precise writing choices under stress. You've got this!</p>
     </div>
-
-    <div class="footer-note" style="margin-top:20px;padding:12px;background:rgba(139,115,230,0.1);border-left:3px solid var(--accent);border-radius:6px">
-      <div style="font-weight:700;color:var(--accent);margin-bottom:6px">★ Pro Tip</div>
-      <div style="font-size:13px;color:var(--text);line-height:1.6">Attempt one complete previous-year paper under timed exam conditions on the day before the exam. This will boost your confidence and help you manage time effectively during the actual examination.</div>
-    </div>
+  </main>
 
   <!-- TOC SIDEBAR (Desktop) -->
   <aside class="toc-sidebar">
     <div class="toc-title">Contents</div>
-    <a href="#unit1" class="toc-link">Unit 1</a>
-    <a href="#unit2" class="toc-link">Unit 2</a>
-    <a href="#unit3" class="toc-link">Unit 3</a>
-    <a href="#unit4" class="toc-link">Unit 4</a>
-    <a href="#unit5" class="toc-link">Unit 5</a>
+    <a href="#checklistProgressTitle" class="toc-link">Top</a>
+    <a href="#sva" class="toc-link">Unit 1 Checklist</a>
+    <a href="#modifiers" class="toc-link">Unit 2 Checklist</a>
+    <a href="#prepositions" class="toc-link">Unit 3 Checklist</a>
+    <a href="#redundancy" class="toc-link">Units 4 &amp; 5 Checklist</a>
   </aside>
 
+  <script src="../assets/js/premium.js"></script>
+
+  <!-- Local Checklist storage logic -->
   <script>
-    window.addEventListener('scroll', () => {
-      const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const scrolled = (window.scrollY / scrollHeight) * 100;
-      document.getElementById('progressBar').style.width = scrolled + '%';
+    document.addEventListener('DOMContentLoaded', () => {
+      const checkBoxes = document.querySelectorAll('.checklist-checkbox');
+      const STORAGE_KEY = 'en_notes_checklist_progress';
+
+      // Load checked states
+      let checkedItems = JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
+      checkBoxes.forEach((cb, idx) => {
+        if (checkedItems[idx]) {
+          cb.checked = true;
+        }
+        
+        // Listen for changes
+        cb.addEventListener('change', () => {
+          checkedItems[idx] = cb.checked;
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedItems));
+          
+          updateChecklistProgress();
+        });
+      });
+
+      function updateChecklistProgress() {
+        const checkedCount = document.querySelectorAll('.checklist-checkbox:checked').length;
+        const totalCount = checkBoxes.length;
+        const pct = totalCount > 0 ? Math.round((checkedCount / totalCount) * 100) : 0;
+        
+        const progTitle = document.getElementById('checklistProgressTitle');
+        if (progTitle) {
+          progTitle.textContent = `Revision Checklist (${checkedCount}/${totalCount} Completed — ${pct}%)`;
+        }
+
+        // Keep unit badges personalized
+        const COMPLETED_UNITS_KEY = 'en_notes_completed_units';
+        let completedUnits = JSON.parse(localStorage.getItem(COMPLETED_UNITS_KEY)) || [];
+        if (pct === 100) {
+          if (!completedUnits.includes('night-before')) {
+            completedUnits.push('night-before');
+          }
+        } else {
+          completedUnits = completedUnits.filter(id => id !== 'night-before');
+        }
+        localStorage.setItem(COMPLETED_UNITS_KEY, JSON.stringify(completedUnits));
+        
+        // Update global nav completed class
+        const navBtn = document.querySelector('.nav-unit-btn[href*="night-before.html"]');
+        if (navBtn) {
+          if (pct === 100) navBtn.classList.add('completed');
+          else navBtn.classList.remove('completed');
+        }
+      }
+      
+      updateChecklistProgress();
     });
   </script>
 </body>

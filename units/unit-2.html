@@ -13,10 +13,12 @@
   <nav class="navbar">
     <a href="../index.html" class="navbar-brand">EN Notes</a>
     <div class="nav-links-desktop">
-      <a href="../units/unit-1.html" class="nav-link">Unit 1</a>
-      <a href="../units/unit-2.html" class="nav-link active">Unit 2</a>
-      <a href="../units/unit-3.html" class="nav-link">Unit 3</a>
-      <a href="../units/unit-4.html" class="nav-link">Unit 4</a>
+      <a href="unit-1.html" class="nav-unit-btn" data-short="U1"><span>Unit 1</span></a>
+      <a href="unit-2.html" class="nav-unit-btn" data-short="U2"><span>Unit 2</span></a>
+      <a href="unit-3.html" class="nav-unit-btn" data-short="U3"><span>Unit 3</span></a>
+      <a href="unit-4.html" class="nav-unit-btn" data-short="U4"><span>Unit 4</span></a>
+      <a href="unit-5.html" class="nav-unit-btn" data-short="U5"><span>Unit 5</span></a>
+      <a href="night-before.html" class="nav-unit-btn" data-short="✓"><span>Checklist</span></a>
     </div>
   </nav>
 
@@ -31,7 +33,7 @@
     <a href="night-before.html" class="sidebar-link">Revision Checklist</a>
 
     <div class="sidebar-title">Resources</div>
-    <a href="../index.html" class="sidebar-link">Home</a>
+    <a href="../index.html" class="sidebar-link">Home Dashboard</a>
   </aside>
 
   <!-- MAIN CONTENT -->
@@ -40,159 +42,300 @@
       <h1 class="page-title">Writing Skills</h1>
       <div class="page-meta">
         <div class="meta-item">✍️ Unit 2</div>
-        <div class="meta-item">8 Sections</div>
-        <div class="meta-item">⏱️ ~50 min read</div>
+        <div class="meta-item">⏱️ ~25 min read</div>
+        <div class="meta-item">🎯 8 Sections</div>
       </div>
     </div>
 
-    <div class="unit-header">
-      <div class="unit-badge amber">UNIT 2</div>
-      <div class="unit-name">Basic Writing Skills</div>
+    <!-- Parchment quote card -->
+    <div class="parchment-card">
+      <div class="parchment-quote">"To write well is at once to think well, to feel well, and to render well."</div>
+      <div class="parchment-author">— Georges-Louis Leclerc</div>
     </div>
 
-    <div class="section">
-      <div class="section-title">1. Types of Sentences</div>
+    <!-- Definition Highlight -->
+    <div class="definition-card">
+      <div class="definition-title">Syllabus Focus: Basic Writing Skills</div>
+      <p>Basic Writing Skills focuses on understanding sentence architectures, grammatical voice, direct narration shift constraints, coherence transitions, and the precise removal of wordiness.</p>
+    </div>
+
+    <!-- 1. Types of Sentences -->
+    <section class="content-section" id="sentence-types">
+      <h2 class="section-heading">1. Three Types of Sentences</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Structuring sentences correctly prevents stylistic monotony. Master these three types:</p>
+      
       <div class="table-wrap">
         <table>
-          <tr><th>Type</th><th>Definition</th><th>Example</th></tr>
-          <tr><td>Simple</td><td>One independent clause</td><td>She studies daily.</td></tr>
-          <tr><td>Compound</td><td>Two clauses joined by coordinating conjunctions (FANBOYS)</td><td>She studies hard, and she scores well.</td></tr>
-          <tr><td>Complex</td><td>One independent + one dependent clause</td><td>Although it was raining, we played football.</td></tr>
+          <thead>
+            <tr><th>Sentence Type</th><th>Definition</th><th>Grammatical Formula & Example</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Simple Sentence</strong></td>
+              <td>Contains exactly one independent clause (subject + verb, complete thought).</td>
+              <td><em>Subject + Verb</em> <br> <span class="vword">"She studies daily."</span></td>
+            </tr>
+            <tr>
+              <td><strong>Compound Sentence</strong></td>
+              <td>Contains two or more independent clauses joined by coordinating conjunctions.</td>
+              <td><em>Ind. Clause + Conjunction + Ind. Clause</em> <br> <span class="vword">"She studies hard, <strong>and</strong> she scores well."</span></td>
+            </tr>
+            <tr>
+              <td><strong>Complex Sentence</strong></td>
+              <td>Contains one independent clause and at least one dependent clause (starts with subordinating conjunction).</td>
+              <td><em>Dependent Clause + Comma + Independent Clause</em> <br> <span class="vword">"<strong>Although</strong> it was raining, we played football."</span></td>
+            </tr>
+          </tbody>
         </table>
       </div>
-      <div class="highlight-bar" style="margin-top:12px">
-        <div style="font-weight:700;color:var(--accent);margin-bottom:6px">★ FANBOYS — Coordinating Conjunctions</div>
-        <div style="font-size:14px;color:var(--text)">For · And · Nor · But · Or · Yet · So</div>
-      </div>
-    </div>
 
-    <div class="section">
-      <div class="section-title">2. Phrases vs. Clauses</div>
-      <div class="table-wrap">
-        <table>
-          <tr><th>Phrase</th><th>Clause</th></tr>
-          <tr><td>No subject or verb<br>In the morning</td><td>Has both a subject and a verb<br>When he arrived</td></tr>
-          <tr><td>After dinner</td><td>Because she was late</td></tr>
-          <tr><td>On the rooftop</td><td>Although it was raining</td></tr>
-        </table>
-      </div>
-    </div>
-
-    <div class="section">
-      <div class="section-title">3. Active &amp; Passive Voice</div>
-      <div class="table-wrap">
-        <table>
-          <tr><th>Active Voice</th><th>Passive Voice</th></tr>
-          <tr><td>Subject performs the action<br>Subject + Verb + Object</td><td>Object receives the action<br>Object + be verb + V3 + by + Subject</td></tr>
-          <tr><td>Riya wrote the letter.</td><td>The letter was written by Riya.</td></tr>
-          <tr><td>She is reading a book.</td><td>A book is being read by her.</td></tr>
-          <tr><td>They will complete the project.</td><td>The project will be completed by them.</td></tr>
-        </table>
-      </div>
-    </div>
-
-    <div class="section">
-      <div class="section-title">4. Direct &amp; Indirect Narration</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">When converting Direct to Indirect speech, apply these changes:</div>
-      <div class="table-wrap">
-        <table>
-          <tr><th>Direct</th><th>Indirect Change</th><th>Example</th></tr>
-          <tr><td>Present Tense</td><td>→ Past Tense</td><td>"I am happy." → he was happy</td></tr>
-          <tr><td>Today</td><td>→ That day</td><td>"today" → that day</td></tr>
-          <tr><td>Tomorrow</td><td>→ The next day</td><td>"tomorrow" → the next day</td></tr>
-          <tr><td>Yesterday</td><td>→ The previous day</td><td>"yesterday" → the previous day</td></tr>
-          <tr><td>This</td><td>→ That</td><td>"this book" → that book</td></tr>
-          <tr><td>These</td><td>→ Those</td><td>"these items" → those items</td></tr>
-        </table>
-      </div>
-      <div class="highlight-bar" style="margin-top:12px">
-        <div style="font-weight:700;color:var(--accent);margin-bottom:6px">Key Narration Examples</div>
-        <div style="font-size:13px;color:var(--text)">
-          <div style="margin-bottom:6px">He said, "I am tired." → He said that he was tired.</div>
-          <div style="margin-bottom:6px">She said, "I have finished my work." → She said that she had finished her work.</div>
-          <div>The teacher said, "Work hard." → The teacher advised the students to work hard.</div>
+      <!-- FANBOYS Definition -->
+      <div class="highlight-bar">
+        <div class="hl-title">★ The FANBOYS Conjunctions (Coordinating)</div>
+        <p style="margin-bottom: 8px; font-size:14px; color: var(--text-secondary);">Coordinating conjunctions connect compound sentences. Remember the acronym <strong>FANBOYS</strong>:</p>
+        <div class="fanboys">
+          <div class="fboy">For</div>
+          <div class="fboy">And</div>
+          <div class="fboy">Nor</div>
+          <div class="fboy">But</div>
+          <div class="fboy">Or</div>
+          <div class="fboy">Yet</div>
+          <div class="fboy">So</div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="section">
-      <div class="section-title">5. Punctuation Quick Reference</div>
+    <!-- 2. Phrases vs. Clauses -->
+    <section class="content-section" id="phrases-clauses">
+      <h2 class="section-heading">2. Phrases vs. Clauses</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Understanding clauses is vital for correct syntax division and avoiding run-on sentences.</p>
+      
       <div class="table-wrap">
         <table>
-          <tr><th>Mark</th><th>Purpose</th><th>Example</th></tr>
-          <tr><td>Period (.)</td><td>Ends a statement</td><td>She went home.</td></tr>
-          <tr><td>Comma (,)</td><td>Separates items or clauses</td><td>I like tea, coffee, and juice.</td></tr>
-          <tr><td>Question Mark (?)</td><td>Ends a question</td><td>Are you ready?</td></tr>
-          <tr><td>Exclamation (!)</td><td>Shows strong emotion</td><td>What a brilliant idea!</td></tr>
-          <tr><td>Colon (:)</td><td>Introduces a list/quote</td><td>Bring these: pen, ruler, eraser.</td></tr>
-          <tr><td>Quotation Marks ("")</td><td>Marks direct speech</td><td>He said, "Hello."</td></tr>
-          <tr><td>Apostrophe (')</td><td>Possession or contraction</td><td>It's Riya's book.</td></tr>
+          <thead>
+            <tr><th>Phrase (No Subject-Verb Union)</th><th>Clause (Has Subject-Verb Union)</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Does not express a complete thought.<br><em>Example:</em> <span class="vword">"In the morning"</span></td>
+              <td>Can be independent (complete) or dependent (incomplete).<br><em>Example:</em> <span class="vword">"When he arrived"</span> (Dep)</td>
+            </tr>
+            <tr>
+              <td>Acts as a single part of speech.<br><em>Example:</em> <span class="vword">"After dinner"</span></td>
+              <td>Contains a functional action.<br><em>Example:</em> <span class="vword">"Because she was late"</span> (Dep)</td>
+            </tr>
+            <tr>
+              <td>No subject-verb relation.<br><em>Example:</em> <span class="vword">"On the rooftop"</span></td>
+              <td>Can stand alone if independent.<br><em>Example:</em> <span class="vword">"We played outside"</span> (Ind)</td>
+            </tr>
+          </tbody>
         </table>
       </div>
-    </div>
+    </section>
 
-    <div class="section">
-      <div class="section-title">6. Coherence &amp; Cohesion</div>
+    <!-- 3. Active & Passive Voice -->
+    <section class="content-section" id="active-passive">
+      <h2 class="section-heading">3. Active &amp; Passive Voice</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Active voice is direct, strong, and concise. Passive voice emphasizes the object or the action rather than the actor.</p>
+      
+      <div class="step-list">
+        <div class="step-item">
+          <div class="step-num">1</div>
+          <div class="step-content">
+            <div class="step-title">Active Voice Formula</div>
+            <p class="step-desc" style="font-family: 'JetBrains Mono', monospace; color: var(--accent-gold); margin-bottom: 6px;">Subject + Verb + Object</p>
+            <p>The subject performs the action directly. <br><em>Example:</em> <span class="vword">"Riya wrote the letter."</span></p>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num">2</div>
+          <div class="step-content">
+            <div class="step-title">Passive Voice Formula</div>
+            <p class="step-desc" style="font-family: 'JetBrains Mono', monospace; color: var(--accent-emerald); margin-bottom: 6px;">Object + (be verb) + Past Participle (V3) + by + Subject</p>
+            <p>The object receives the action, and the performer is pushed to the end. <br><em>Example:</em> <span class="vword">"The letter was written by Riya."</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top: 20px;">
+        <h4 style="margin: 10px 18px 4px; font-family: 'Inter', sans-serif; font-size:14px; text-transform:uppercase; color: var(--accent-gold);">Key Transpositions</h4>
+        <table>
+          <thead>
+            <tr><th>Active Voice</th><th>Passive Transposition</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>He wrote a letter.</td><td>A letter <strong>was written</strong> by him.</td></tr>
+            <tr><td>She is reading a book.</td><td>A book <strong>is being read</strong> by her.</td></tr>
+            <tr><td>They will complete the project.</td><td>The project <strong>will be completed</strong> by them.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4. Direct & Indirect Narration -->
+    <section class="content-section" id="narration">
+      <h2 class="section-heading">4. Direct &amp; Indirect Narration</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Narration transpositions require precise shifts in tenses, time referents, and pronouns.</p>
+      
       <div class="table-wrap">
         <table>
-          <tr><th>Coherence</th><th>Cohesion</th></tr>
-          <tr><td>Logical flow of ideas</td><td>Smooth connection of sentences</td></tr>
-          <tr><td>Chronological order</td><td>Use of pronouns</td></tr>
-          <tr><td>Cause and effect</td><td>Transition words (However, Therefore, Moreover, Finally)</td></tr>
-          <tr><td>General → Specific</td><td>Repetition of key words</td></tr>
+          <thead>
+            <tr><th>Direct Speech Element</th><th>Indirect Transposition Rule</th><th>Example Direct → Indirect</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Present Simple</td><td>→ Past Simple</td><td>"I am tired." → He said he <strong>was</strong> tired.</td></tr>
+            <tr><td>Present Perfect</td><td>→ Past Perfect</td><td>"I have finished." → She said she <strong>had</strong> finished.</td></tr>
+            <tr><td>Today</td><td>→ That day</td><td>"I go today." → He said he went <strong>that day</strong>.</td></tr>
+            <tr><td>Tomorrow</td><td>→ The next day</td><td>"I leave tomorrow." → She said she left <strong>the next day</strong>.</td></tr>
+            <tr><td>Yesterday</td><td>→ The previous day</td><td>"I came yesterday." → He said he came <strong>the previous day</strong>.</td></tr>
+            <tr><td>This / These</td><td>→ That / Those</td><td>"Buy this book." → She told him to buy <strong>that</strong> book.</td></tr>
+          </tbody>
         </table>
       </div>
-    </div>
+    </section>
 
-    <div class="section">
-      <div class="section-title">7. Precise Writing</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">Avoid wordy phrases. Replace with precise alternatives:</div>
+    <!-- 5. Punctuation Reference -->
+    <section class="content-section" id="punctuation">
+      <h2 class="section-heading">5. Punctuation Guide</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Correct punctuation ensures proper sentence boundaries and structural clarity.</p>
+      
       <div class="table-wrap">
         <table>
-          <tr><th>Wordy (Avoid)</th><th>Precise (Use)</th></tr>
-          <tr><td>Very big</td><td>Huge</td></tr>
-          <tr><td>Made a decision</td><td>Decided</td></tr>
-          <tr><td>Due to the fact that</td><td>Because</td></tr>
-          <tr><td>At this point in time</td><td>Now</td></tr>
-          <tr><td>In spite of the fact that</td><td>Although</td></tr>
+          <thead>
+            <tr><th>Mark</th><th>Grammatical Purpose</th><th>Correct Example</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Period (.)</strong></td><td>Terminates a declarative statement.</td><td>The class is over.</td></tr>
+            <tr><td><strong>Comma (,)</strong></td><td>Divides items or marks introductory clauses.</td><td>I bought a pen, paper, and ink.</td></tr>
+            <tr><td><strong>Question Mark (?)</strong></td><td>Terminates direct interrogations.</td><td>Are you joining us?</td></tr>
+            <tr><td><strong>Exclamation (!)</strong></td><td>Marks sudden emotions or commands.</td><td>What a brilliant design!</td></tr>
+            <tr><td><strong>Colon (:)</strong></td><td>Introduces lists, details, or explanations.</td><td>Study these: grammar, spelling, vocab.</td></tr>
+            <tr><td><strong>Quotation (" ")</strong></td><td>Delineates direct quotes or speech.</td><td>He said, "Be precise."</td></tr>
+            <tr><td><strong>Apostrophe (')</strong></td><td>Indicates possessives or contractions.</td><td>It is John's dictionary.</td></tr>
+          </tbody>
         </table>
       </div>
-    </div>
+    </section>
 
-    <div class="section">
-      <div class="section-title">8. Most Important Transformations</div>
+    <!-- 6. Coherence & Cohesion -->
+    <section class="content-section" id="coherence-cohesion">
+      <h2 class="section-heading">6. Coherence &amp; Cohesion</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Coherence controls logical flow, while cohesion handles grammatical transitions.</p>
+      
       <div class="table-wrap">
         <table>
-          <tr><th>Transformation</th><th>Original</th><th>Transformed</th></tr>
-          <tr><td>Simple → Compound</td><td>Because of his illness, he stayed home.</td><td>He was ill, so he stayed home.</td></tr>
-          <tr><td>Compound → Complex</td><td>She worked hard, so she passed.</td><td>Because she worked hard, she passed.</td></tr>
-          <tr><td>Active → Passive</td><td>He wrote a letter.</td><td>A letter was written by him.</td></tr>
-          <tr><td>Direct → Indirect</td><td>He said, "I am tired."</td><td>He said that he was tired.</td></tr>
+          <thead>
+            <tr><th>Coherence (Conceptual Logic)</th><th>Cohesion (Sentence Connective Glue)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Logical order of ideas and arguments.</td><td>Smooth linking of sentences.</td></tr>
+            <tr><td>Use chronological layout.</td><td>Use pronouns (he, she, they) to prevent repetition.</td></tr>
+            <tr><td>Use cause-and-effect transitions.</td><td>Use transition words: <span class="vword">Therefore, However, Moreover, Finally</span>.</td></tr>
+            <tr><td>Layout: General → Specific details.</td><td>Keep lexical threads repeating for emphasis.</td></tr>
+          </tbody>
         </table>
       </div>
-    </div>
+    </section>
 
-    </div>
+    <!-- 7. Precise Writing -->
+    <section class="content-section" id="precise-writing">
+      <h2 class="section-heading">7. Precise Writing</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Avoid verbose phrases. Be direct, clear, and economical with words:</p>
+      
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Wordy Phrase (Avoid)</th><th>Precise Word (Use)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="wrong">At this point in time</span></td><td><span class="correct">Now</span></td></tr>
+            <tr><td><span class="wrong">Due to the fact that</span></td><td><span class="correct">Because</span></td></tr>
+            <tr><td><span class="wrong">In spite of the fact that</span></td><td><span class="correct">Although</span></td></tr>
+            <tr><td><span class="wrong">Made a decision to</span></td><td><span class="correct">Decided</span></td></tr>
+            <tr><td><span class="wrong">In close proximity to</span></td><td><span class="correct">Near</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 8. Most Important Transformations -->
+    <section class="content-section" id="transformations">
+      <h2 class="section-heading">8. Clause Transformations</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Transforming clause layout is a high-yield question format in semester exams:</p>
+      
+      <div class="vocab-list">
+        <div class="vocab-card" style="border-left-color: var(--accent-gold);">
+          <div class="ex-label">Simple → Compound</div>
+          <p style="margin-bottom: 8px;"><strong>Simple:</strong> "Because of his illness, he stayed home."</p>
+          <p><strong>Compound:</strong> <span class="correct">"He was ill, <strong>so</strong> he stayed home."</span> (Connected with coordinating conjunction)</p>
+        </div>
+
+        <div class="vocab-card" style="border-left-color: var(--accent-emerald);">
+          <div class="ex-label" style="color: var(--accent-emerald);">Compound → Complex</div>
+          <p style="margin-bottom: 8px;"><strong>Compound:</strong> "She worked hard, so she passed the exam."</p>
+          <p><strong>Complex:</strong> <span class="correct">"<strong>Because</strong> she worked hard, she passed the exam."</span> (Includes dependent clause)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Practice Questions Accordions -->
+    <section class="content-section practice-section" id="practice">
+      <h2 class="section-heading">Practice Questions</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Solve these questions to test your sentence and grammar transposition limits.</p>
+      
+      <details class="accordion-item">
+        <summary class="accordion-summary">Exercise 1: Identify Sentence Types</summary>
+        <div class="accordion-content">
+          Identify the sentence structures for the following:
+          <ol style="margin-left: 20px; margin-top: 10px; line-height: 2;">
+            <li>"We finished our homework and went to bed." — <span class="correct">Simple Sentence</span> (one subject "We", compound verb "finished and went", single independent clause).</li>
+            <li>"We finished our homework, and we went to bed." — <span class="correct">Compound Sentence</span> (two independent clauses connected by comma + coordinating conjunction "and").</li>
+            <li>"Since we finished our homework, we went to bed." — <span class="correct">Complex Sentence</span> (one dependent clause "Since we finished our homework" + one independent clause).</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="accordion-item">
+        <summary class="accordion-summary">Exercise 2: Voice Transpositions</summary>
+        <div class="accordion-content">
+          Transpose these sentences to passive voice:
+          <ol style="margin-left: 20px; margin-top: 10px; line-height: 2;">
+            <li>"The scientist conducts the experiment." — <span class="correct">"The experiment is conducted by the scientist."</span></li>
+            <li>"The chef was preparing the signature dessert." — <span class="correct">"The signature dessert was being prepared by the chef."</span></li>
+            <li>"They will announce the results tomorrow." — <span class="correct">"The results will be announced by them tomorrow."</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="accordion-item">
+        <summary class="accordion-summary">Exercise 3: Narration Transpositions</summary>
+        <div class="accordion-content">
+          Transpose these sentences to indirect speech:
+          <ol style="margin-left: 20px; margin-top: 10px; line-height: 2;">
+            <li>"He said, 'I finished the task yesterday.'" — <span class="correct">"He said that he had finished the task the previous day."</span></li>
+            <li>"She said, 'Are you coming with me?'" — <span class="correct">"She asked if I was coming with her."</span></li>
+            <li>"The captain said, 'Attack now!'" — <span class="correct">"The captain ordered the squad to attack then."</span></li>
+          </ol>
+        </div>
+      </details>
+    </section>
+  </main>
 
   <!-- TOC SIDEBAR (Desktop) -->
   <aside class="toc-sidebar">
     <div class="toc-title">Contents</div>
-    <a href="#sentence-types" class="toc-link">Sentence Types</a>
-    <a href="#fanboys" class="toc-link">FANBOYS</a>
-    <a href="#active-passive" class="toc-link">Voice</a>
-    <a href="#narration" class="toc-link">Narration</a>
-    <a href="#punctuation" class="toc-link">Punctuation</a>
-    <a href="#coherence" class="toc-link">Coherence</a>
-    <a href="#precise" class="toc-link">Precise Writing</a>
-    <a href="#transformations" class="toc-link">Transformations</a>
+    <a href="#sentence-types" class="toc-link">1. Sentence Types</a>
+    <a href="#phrases-clauses" class="toc-link">2. Phrases vs. Clauses</a>
+    <a href="#active-passive" class="toc-link">3. Voice Formulas</a>
+    <a href="#narration" class="toc-link">4. Narration Shifts</a>
+    <a href="#punctuation" class="toc-link">5. Punctuation Guide</a>
+    <a href="#coherence-cohesion" class="toc-link">6. Coherence</a>
+    <a href="#precise-writing" class="toc-link">7. Wordiness</a>
+    <a href="#transformations" class="toc-link">8. Transpositions</a>
+    <a href="#practice" class="toc-link">9. Practice Zone</a>
   </aside>
 
-  <script>
-    window.addEventListener('scroll', () => {
-      const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const scrolled = (window.scrollY / scrollHeight) * 100;
-      document.getElementById('progressBar').style.width = scrolled + '%';
-    });
-  </script>
+  <script src="../assets/js/premium.js"></script>
 </body>
 </html>

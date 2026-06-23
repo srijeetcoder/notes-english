@@ -13,10 +13,12 @@
   <nav class="navbar">
     <a href="index.html" class="navbar-brand">EN Notes</a>
     <div class="nav-links-desktop">
-      <a href="#vocabulary" class="nav-link">Vocabulary</a>
-      <a href="#grammar" class="nav-link">Grammar</a>
-      <a href="#writing" class="nav-link">Writing</a>
-      <a href="#resources" class="nav-link">Resources</a>
+      <a href="units/unit-1.html" class="nav-unit-btn" data-short="U1"><span>Unit 1</span></a>
+      <a href="units/unit-2.html" class="nav-unit-btn" data-short="U2"><span>Unit 2</span></a>
+      <a href="units/unit-3.html" class="nav-unit-btn" data-short="U3"><span>Unit 3</span></a>
+      <a href="units/unit-4.html" class="nav-unit-btn" data-short="U4"><span>Unit 4</span></a>
+      <a href="units/unit-5.html" class="nav-unit-btn" data-short="U5"><span>Unit 5</span></a>
+      <a href="units/night-before.html" class="nav-unit-btn" data-short="✓"><span>Checklist</span></a>
     </div>
   </nav>
 
@@ -30,10 +32,10 @@
     <a href="units/unit-5.html" class="sidebar-link">Practice & Formats</a>
     <a href="units/night-before.html" class="sidebar-link">Revision Checklist</a>
 
-    <div class="sidebar-title">Resources</div>
-    <a href="#" class="sidebar-link">Previous Papers</a>
-    <a href="#" class="sidebar-link">Important Questions</a>
-    <a href="#" class="sidebar-link">Bookmarks</a>
+    <div class="sidebar-title">Interactive</div>
+    <a href="#" class="sidebar-link" onclick="triggerInteractiveFeature('Bookmarks'); return false;">Bookmarks</a>
+    <a href="#" class="sidebar-link" onclick="triggerInteractiveFeature('Quiz Zone'); return false;">Quiz Zone</a>
+    <a href="#" class="sidebar-link" onclick="triggerInteractiveFeature('Important Questions'); return false;">Important Questions</a>
   </aside>
 
   <!-- HERO SECTION -->
@@ -46,6 +48,8 @@
         <input type="text" class="search-bar" id="searchInput" placeholder="Search topics, concepts, definitions...">
       </div>
     </div>
+    <!-- Library Silhouette background -->
+    <div class="hero-bookshelf"></div>
   </header>
 
   <!-- MAIN CONTENT -->
@@ -55,71 +59,119 @@
       <h2 class="section-title">Study Materials</h2>
       
       <div class="categories-grid">
-        <!-- Vocabulary -->
+        <!-- 1. Vocabulary Builder -->
         <a href="units/unit-1.html" class="category-card">
           <span class="category-icon">📚</span>
-          <h3 class="category-title">Vocabulary Building</h3>
+          <h3 class="category-title">Vocabulary Builder</h3>
           <p class="category-description">Master word formation, roots, prefixes, suffixes, synonyms, antonyms, and acronyms.</p>
           <span class="category-link">Explore <span>→</span></span>
         </a>
 
-        <!-- Grammar -->
+        <!-- 2. Grammar Notes -->
         <a href="units/unit-2.html" class="category-card">
           <span class="category-icon">✍️</span>
-          <h3 class="category-title">Writing Skills</h3>
-          <p class="category-description">Learn sentence types, active/passive voice, narration, punctuation, and coherence.</p>
+          <h3 class="category-title">Grammar Notes</h3>
+          <p class="category-description">Learn sentence types, active/passive voice, direct/indirect narration, punctuation, and coherence.</p>
           <span class="category-link">Explore <span>→</span></span>
         </a>
 
-        <!-- Common Errors -->
-        <a href="units/unit-3.html" class="category-card">
-          <span class="category-icon">⚠️</span>
-          <h3 class="category-title">Common Errors</h3>
-          <p class="category-description">Master grammar rules, articles, prepositions, and avoid common writing mistakes.</p>
-          <span class="category-link">Explore <span>→</span></span>
-        </a>
-
-        <!-- Sensible Writing -->
-        <a href="units/unit-4.html" class="category-card">
-          <span class="category-icon">🎯</span>
-          <h3 class="category-title">Sensible Writing</h3>
-          <p class="category-description">Understand writing modes, introduction and conclusion structures for essays.</p>
-          <span class="category-link">Explore <span>→</span></span>
-        </a>
-
-        <!-- Writing Formats -->
+        <!-- 3. Writing Skills -->
         <a href="units/unit-5.html" class="category-card">
-          <span class="category-icon">📄</span>
-          <h3 class="category-title">Writing Practice</h3>
-          <p class="category-description">Master essay writing, précis, business letters, CVs, emails, and comprehension.</p>
+          <span class="category-icon">🖊️</span>
+          <h3 class="category-title">Writing Skills</h3>
+          <p class="category-description">Master essay structures, précis writing, cover letters, CVs, and business letters.</p>
           <span class="category-link">Explore <span>→</span></span>
         </a>
 
-        <!-- Revision -->
+        <!-- 4. Reading Comprehension -->
+        <a href="units/unit-5.html#comprehension" class="category-card">
+          <span class="category-icon">📖</span>
+          <h3 class="category-title">Reading Comprehension</h3>
+          <p class="category-description">Develop effective strategies for reading actively, understanding main ideas, and summarizing passages.</p>
+          <span class="category-link">Explore <span>→</span></span>
+        </a>
+
+        <!-- 5. Literature -->
+        <a href="#" class="category-card" onclick="triggerInteractiveFeature('Literature'); return false;">
+          <span class="category-icon">🎭</span>
+          <h3 class="category-title">Literature</h3>
+          <p class="category-description">Study literary devices, motifs, themes, and key quotes from classic literature works.</p>
+          <span class="category-link">Open Modal <span>→</span></span>
+        </a>
+
+        <!-- 6. Practice Questions -->
+        <a href="units/unit-1.html#practice" class="category-card">
+          <span class="category-icon">❓</span>
+          <h3 class="category-title">Practice Questions</h3>
+          <p class="category-description">Test your skills with targeted practice exercises and questions at the end of each study unit.</p>
+          <span class="category-link">Solve <span>→</span></span>
+        </a>
+
+        <!-- 7. Previous Year Papers -->
+        <a href="#" class="category-card" onclick="triggerInteractiveFeature('Previous Year Papers'); return false;">
+          <span class="category-icon">📄</span>
+          <h3 class="category-title">Previous Year Papers</h3>
+          <p class="category-description">Download and practice semester examination papers to get familiar with the test structure.</p>
+          <span class="category-link">Download <span>→</span></span>
+        </a>
+
+        <!-- 8. Important Questions -->
+        <a href="#" class="category-card" onclick="triggerInteractiveFeature('Important Questions'); return false;">
+          <span class="category-icon">✨</span>
+          <h3 class="category-title">Important Questions</h3>
+          <p class="category-description">Review high-yield academic questions curated specifically for last-minute exam preparation.</p>
+          <span class="category-link">View <span>→</span></span>
+        </a>
+
+        <!-- 9. Chapter Notes -->
+        <a href="#" class="category-card" onclick="triggerInteractiveFeature('Chapter Notes'); return false;">
+          <span class="category-icon">📓</span>
+          <h3 class="category-title">Chapter Notes</h3>
+          <p class="category-description">Access condensed quick-revision notes and cheat sheets for all five syllabus units.</p>
+          <span class="category-link">Browse <span>→</span></span>
+        </a>
+
+        <!-- 10. Revision Sheets -->
         <a href="units/night-before.html" class="category-card">
           <span class="category-icon">✅</span>
-          <h3 class="category-title">Revision Checklist</h3>
-          <p class="category-description">Complete 24-item checklist covering all topics. Perfect for last-minute prep.</p>
+          <h3 class="category-title">Revision Sheets</h3>
+          <p class="category-description">Complete the 24-item syllabus checklist covering every topic before exam day.</p>
           <span class="category-link">Review <span>→</span></span>
+        </a>
+
+        <!-- 11. Quiz Zone -->
+        <a href="#" class="category-card" onclick="triggerInteractiveFeature('Quiz Zone'); return false;">
+          <span class="category-icon">🎯</span>
+          <h3 class="category-title">Quiz Zone</h3>
+          <p class="category-description">Challenge yourself with interactive quizzes on vocabulary, grammar, and writing formats.</p>
+          <span class="category-link">Play <span>→</span></span>
+        </a>
+
+        <!-- 12. Bookmarks -->
+        <a href="#" class="category-card" onclick="triggerInteractiveFeature('Bookmarks'); return false;">
+          <span class="category-icon">🔖</span>
+          <h3 class="category-title">Bookmarks</h3>
+          <p class="category-description">View and return to your saved study sections and bookmarked topics across the site.</p>
+          <span class="category-link">View <span>→</span></span>
         </a>
       </div>
     </section>
 
     <!-- QUICK STATS -->
     <section class="content-section">
-      <h2 class="section-heading">Study Guide</h2>
+      <h2 class="section-heading">Study Guide Dashboard</h2>
       <div class="categories-grid" style="margin-top: var(--space-lg);">
-        <div class="category-card">
-          <div style="font-family: 'Playfair Display', serif; font-size: 36px; color: var(--accent-gold); margin-bottom: 8px;">250+</div>
-          <div style="color: var(--text-secondary);">Vocabulary Words</div>
+        <div class="category-card" style="text-align: center;">
+          <div style="font-family: 'Playfair Display', serif; font-size: 42px; color: var(--accent-gold); margin-bottom: 8px;">250+</div>
+          <div style="color: var(--text-secondary); font-weight: 500;">Vocabulary Words</div>
         </div>
-        <div class="category-card">
-          <div style="font-family: 'Playfair Display', serif; font-size: 36px; color: var(--accent-gold); margin-bottom: 8px;">50+</div>
-          <div style="color: var(--text-secondary);">Grammar Rules</div>
+        <div class="category-card" style="text-align: center;">
+          <div style="font-family: 'Playfair Display', serif; font-size: 42px; color: var(--accent-gold); margin-bottom: 8px;">50+</div>
+          <div style="color: var(--text-secondary); font-weight: 500;">Grammar & Writing Rules</div>
         </div>
-        <div class="category-card">
-          <div style="font-family: 'Playfair Display', serif; font-size: 36px; color: var(--accent-gold); margin-bottom: 8px;">24</div>
-          <div style="color: var(--text-secondary);">Revision Topics</div>
+        <div class="category-card" style="text-align: center;">
+          <div style="font-family: 'Playfair Display', serif; font-size: 42px; color: var(--accent-gold); margin-bottom: 8px;">24</div>
+          <div style="color: var(--text-secondary); font-weight: 500;">Syllabus Checklist Items</div>
         </div>
       </div>
     </section>
@@ -133,41 +185,10 @@
     <a href="units/unit-2.html" class="toc-link">Writing Skills</a>
     <a href="units/unit-3.html" class="toc-link">Common Errors</a>
     <a href="units/unit-4.html" class="toc-link">Sensible Writing</a>
-    <a href="units/unit-5.html" class="toc-link">Practice</a>
+    <a href="units/unit-5.html" class="toc-link">Practice Formats</a>
   </aside>
 
-  <script>
-    // Progress Bar
-    window.addEventListener('scroll', () => {
-      const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const scrolled = (window.scrollY / scrollHeight) * 100;
-      document.getElementById('progressBar').style.width = scrolled + '%';
-    });
-
-    // Search functionality
-    document.getElementById('searchInput').addEventListener('keypress', (e) => {
-      if (e.key === 'Enter') {
-        const query = e.target.value.toLowerCase();
-        if (query.includes('vocab')) window.location.href = 'units/unit-1.html';
-        else if (query.includes('writing') || query.includes('skill')) window.location.href = 'units/unit-2.html';
-        else if (query.includes('error') || query.includes('grammar')) window.location.href = 'units/unit-3.html';
-        else if (query.includes('sensible') || query.includes('essay')) window.location.href = 'units/unit-4.html';
-        else if (query.includes('format') || query.includes('practice')) window.location.href = 'units/unit-5.html';
-      }
-    });
-
-    // Animate on scroll
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('animate-on-scroll');
-        }
-      });
-    });
-
-    document.querySelectorAll('.category-card').forEach(el => {
-      observer.observe(el);
-    });
-  </script>
+  <!-- Global Javascript link -->
+  <script src="assets/js/premium.js"></script>
 </body>
 </html>

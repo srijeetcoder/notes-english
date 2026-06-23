@@ -13,10 +13,12 @@
   <nav class="navbar">
     <a href="../index.html" class="navbar-brand">EN Notes</a>
     <div class="nav-links-desktop">
-      <a href="../units/unit-1.html" class="nav-link">Unit 1</a>
-      <a href="../units/unit-2.html" class="nav-link">Unit 2</a>
-      <a href="../units/unit-3.html" class="nav-link active">Unit 3</a>
-      <a href="../units/unit-4.html" class="nav-link">Unit 4</a>
+      <a href="unit-1.html" class="nav-unit-btn" data-short="U1"><span>Unit 1</span></a>
+      <a href="unit-2.html" class="nav-unit-btn" data-short="U2"><span>Unit 2</span></a>
+      <a href="unit-3.html" class="nav-unit-btn" data-short="U3"><span>Unit 3</span></a>
+      <a href="unit-4.html" class="nav-unit-btn" data-short="U4"><span>Unit 4</span></a>
+      <a href="unit-5.html" class="nav-unit-btn" data-short="U5"><span>Unit 5</span></a>
+      <a href="night-before.html" class="nav-unit-btn" data-short="✓"><span>Checklist</span></a>
     </div>
   </nav>
 
@@ -31,7 +33,7 @@
     <a href="night-before.html" class="sidebar-link">Revision Checklist</a>
 
     <div class="sidebar-title">Resources</div>
-    <a href="../index.html" class="sidebar-link">Home</a>
+    <a href="../index.html" class="sidebar-link">Home Dashboard</a>
   </aside>
 
   <!-- MAIN CONTENT -->
@@ -40,162 +42,254 @@
       <h1 class="page-title">Common Errors</h1>
       <div class="page-meta">
         <div class="meta-item">⚠️ Unit 3</div>
-        <div class="meta-item">7 Sections</div>
-        <div class="meta-item">⏱️ ~40 min read</div>
+        <div class="meta-item">⏱️ ~25 min read</div>
+        <div class="meta-item">🎯 7 Sections</div>
       </div>
     </div>
 
-    <div class="unit-header">
-      <div class="unit-badge red">UNIT 3</div>
-      <div class="unit-name">Common Errors</div>
+    <!-- Parchment quote card -->
+    <div class="parchment-card">
+      <div class="parchment-quote">"An error does not become a mistake until you refuse to correct it."</div>
+      <div class="parchment-author">— Orlando Aloysius Battista</div>
     </div>
 
-    <div class="section">
-      <div class="section-title">1. Subject-Verb Agreement (SVA)</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">The verb must agree with the subject in number (singular/plural) and person.</div>
+    <!-- Definition Highlight -->
+    <div class="definition-card">
+      <div class="definition-title">Syllabus Focus: Common Errors</div>
+      <p>Common Errors analyzes grammatical anomalies including Subject-Verb mismatching, erroneous article placement (phonetic errors), prepositions shifts, and structural layout issues like misplaced modifiers.</p>
+    </div>
+
+    <!-- 1. Subject-Verb Agreement (SVA) -->
+    <section class="content-section" id="sva">
+      <h2 class="section-heading">1. Subject-Verb Agreement (SVA)</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">The verb must agree in number (singular or plural) and person with its grammatical subject. Study these rules:</p>
       
-      <div class="highlight-bar" style="margin-bottom:12px">
-        <div style="font-weight:700;color:var(--accent);margin-bottom:6px">✗ Incorrect</div>
-        <div style="font-size:13px;color:var(--text)">The team are playing well. (Treating team as plural)</div>
+      <div class="step-list">
+        <div class="step-item">
+          <div class="step-num">1</div>
+          <div class="step-content">
+            <div class="step-title">Collective Noun Rule</div>
+            <p class="step-desc">Collective nouns (team, group, committee, family) are singular when acting as a single unit.</p>
+            <p>Incorrect: <span class="wrong">"The committee are deciding the winner."</span><br>Correct: <span class="correct">"The committee <strong>is</strong> deciding the winner."</span></p>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num">2</div>
+          <div class="step-content">
+            <div class="step-title">Neither / Either Rule</div>
+            <p class="step-desc">When subjects are linked with "neither...nor" or "either...or", the verb agrees with the closer subject.</p>
+            <p>Incorrect: <span class="wrong">"Neither the boys nor the girl are here."</span><br>Correct: <span class="correct">"Neither the boys nor the girl <strong>is</strong> here."</span> (girl is singular)</p>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num">3</div>
+          <div class="step-content">
+            <div class="step-title">Plural Phrase Modifier Rule</div>
+            <p class="step-desc">Prepositional phrases between the subject and verb do not change the subject's number.</p>
+            <p>Incorrect: <span class="wrong">"The group of students are studying."</span><br>Correct: <span class="correct">"The group of students <strong>is</strong> studying."</span> (subject is "group", not "students")</p>
+          </div>
+        </div>
       </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Incorrect Subject-Verb Agreement</th><th>Correct Grammar Match</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="wrong">He go to school daily.</span></td><td><span class="correct">He goes to school daily.</span></td></tr>
+            <tr><td><span class="wrong">Everyone have done their work.</span></td><td><span class="correct">Everyone has done his/her work.</span> (Everyone = Singular)</td></tr>
+            <tr><td><span class="wrong">Economics are a difficult subject.</span></td><td><span class="correct">Economics is a difficult subject.</span> (Plural title, singular theme)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 2. Noun-Pronoun Agreement -->
+    <section class="content-section" id="np-agreement">
+      <h2 class="section-heading">2. Noun-Pronoun Agreement</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Pronouns must match their antecedent nouns in both gender and number.</p>
       
-      <div class="highlight-bar" style="background:rgba(139,115,230,0.1);border-left:3px solid #8B73E6">
-        <div style="font-weight:700;color:var(--accent);margin-bottom:6px">✓ Correct</div>
-        <div style="font-size:13px;color:var(--text)">The team is playing well. (Team is singular)</div>
-      </div>
-
-      <div class="table-wrap" style="margin-top:12px">
-        <table>
-          <tr><th>Incorrect</th><th>Correct</th></tr>
-          <tr><td>She are going home.</td><td>She is going home.</td></tr>
-          <tr><td>The group of students are studying.</td><td>The group of students is studying.</td></tr>
-          <tr><td>Either you or I am wrong.</td><td>Either you or I are wrong.</td></tr>
-          <tr><td>Neither the boys nor the girl are here.</td><td>Neither the boys nor the girl is here.</td></tr>
-        </table>
-      </div>
-
-      <div class="highlight-bar" style="margin-top:12px">
-        <div style="font-weight:700;color:var(--accent);margin-bottom:6px">★ Key SVA Rule</div>
-        <div style="font-size:13px;color:var(--text)">Collective nouns (team, group, committee, family) are singular. Use <strong>is/are/has/have</strong> accordingly.</div>
-      </div>
-    </div>
-
-    <div class="section">
-      <div class="section-title">2. Noun-Pronoun Agreement</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">Pronouns must agree with the noun in number and gender.</div>
       <div class="table-wrap">
         <table>
-          <tr><th>Incorrect</th><th>Correct</th></tr>
-          <tr><td>The boy lost their book.</td><td>The boy lost his book.</td></tr>
-          <tr><td>Each student should submit their assignment.</td><td>Each student should submit his/her assignment.</td></tr>
-          <tr><td>Neither Mary nor John completed their homework.</td><td>Neither Mary nor John completed their homework.</td></tr>
+          <thead>
+            <tr><th>Incorrect Agreement</th><th>Correct Antecedent Match</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="wrong">The boy lost their book.</span></td><td><span class="correct">The boy lost his book.</span> (Singular boy)</td></tr>
+            <tr><td><span class="wrong">Each student should submit their assignment.</span></td><td><span class="correct">Each student should submit his/her assignment.</span> (Each = Singular)</td></tr>
+            <tr><td><span class="wrong">Neither John nor Mary finished their homework.</span></td><td><span class="correct">Neither John nor Mary finished his or her homework.</span></td></tr>
+          </tbody>
         </table>
       </div>
-    </div>
+    </section>
 
-    <div class="section">
-      <div class="section-title">3. Misplaced Modifiers</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">A modifier should be placed next to the word it modifies.</div>
-      <div class="highlight-bar" style="margin-bottom:12px">
-        <div style="font-weight:700;color:var(--accent);margin-bottom:6px">✗ Incorrect</div>
-        <div style="font-size:13px;color:var(--text)">Wearing a red dress, the room was brightened by her presence.</div>
-        <div style="font-size:12px;color:var(--subtle);margin-top:4px">(The modifier suggests the room wore a dress!)</div>
-      </div>
+    <!-- 3. Misplaced Modifiers -->
+    <section class="content-section" id="modifiers">
+      <h2 class="section-heading">3. Misplaced &amp; Dangling Modifiers</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">A modifier must align adjacent to the exact word or concept it describes to prevent logical absurdity.</p>
       
-      <div class="highlight-bar" style="background:rgba(139,115,230,0.1);border-left:3px solid #8B73E6">
-        <div style="font-weight:700;color:var(--accent);margin-bottom:6px">✓ Correct</div>
-        <div style="font-size:13px;color:var(--text)">Wearing a red dress, she brightened the room with her presence.</div>
-      </div>
-    </div>
+      <div class="vocab-list">
+        <div class="vocab-card" style="border-left-color: var(--accent-crimson);">
+          <div class="ex-label" style="color: var(--accent-crimson);">✗ Incorrect / Misplaced Modifier</div>
+          <p style="font-style: italic; margin-bottom: 8px;">"Wearing a red dress, the room was brightened by her presence."</p>
+          <p style="font-size:12px; color: var(--text-muted);">This layout implies that the room itself was wearing the red dress!</p>
+        </div>
 
-    <div class="section">
-      <div class="section-title">4. Articles: A, An, The</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">Use articles correctly before nouns.</div>
+        <div class="vocab-card" style="border-left-color: var(--accent-emerald);">
+          <div class="ex-label" style="color: var(--accent-emerald);">✓ Corrected Modifier</div>
+          <p style="font-style: italic; margin-bottom: 8px;"><span class="correct">"Wearing a red dress, she brightened the room with her presence."</span></p>
+          <p style="font-size:12px; color: var(--text-muted);">The modifying clause is placed adjacent to the correct subject ("she").</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Articles: A, An, The -->
+    <section class="content-section" id="articles">
+      <h2 class="section-heading">4. Articles — A, An, The</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Article choice is governed by <strong>phonetic vowel/consonant sounds</strong>, not just written letters.</p>
+      
       <div class="table-wrap">
         <table>
-          <tr><th>Article</th><th>Use</th><th>Example</th></tr>
-          <tr><td>A</td><td>Before consonant sounds (singular, indefinite)</td><td>a book, a day, a university</td></tr>
-          <tr><td>An</td><td>Before vowel sounds (singular, indefinite)</td><td>an apple, an hour, an elephant</td></tr>
-          <tr><td>The</td><td>Before definite/specific nouns</td><td>the book, the sun, the United States</td></tr>
+          <thead>
+            <tr><th>Article</th><th>Correct Usage Constraint</th><th>Crucial Examples</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>A</strong></td>
+              <td>Used before words starting with a consonant sound.</td>
+              <td>A book, a car, <strong>a university</strong> (starts with 'yoo' sound)</td>
+            </tr>
+            <tr>
+              <td><strong>An</strong></td>
+              <td>Used before words starting with a vowel sound.</td>
+              <td>An apple, an elephant, <strong>an hour</strong> ('h' is silent, starts with 'ow' sound)</td>
+            </tr>
+            <tr>
+              <td><strong>The</strong></td>
+              <td>Definite article for specific or unique entities.</td>
+              <td>The Sun, the Ganga, the President, the United Kingdom</td>
+            </tr>
+          </tbody>
         </table>
       </div>
-      <div class="highlight-bar" style="margin-top:12px">
-        <div style="font-weight:700;color:var(--accent);margin-bottom:4px">Quick Tip</div>
-        <div style="font-size:13px;color:var(--text)">"An hour" not "a hour" — 'h' is silent. "A university" not "an university" — 'u' makes a consonant sound.</div>
-      </div>
-    </div>
+    </section>
 
-    <div class="section">
-      <div class="section-title">5. Important Prepositions</div>
+    <!-- 5. Important Prepositions -->
+    <section class="content-section" id="prepositions">
+      <h2 class="section-heading">5. Important Prepositions</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Prepositions anchor relationships. Study this quick-reference table for common cases:</p>
+      
       <div class="table-wrap">
         <table>
-          <tr><th>Preposition</th><th>Usage</th><th>Example</th></tr>
-          <tr><td>At</td><td>Specific time / point</td><td>At 5 PM, at the door</td></tr>
-          <tr><td>In</td><td>Larger areas / months / years</td><td>In India, in June, in 2024</td></tr>
-          <tr><td>On</td><td>Surfaces / dates / days</td><td>On the table, on Monday, on January 15</td></tr>
-          <tr><td>For</td><td>Duration of time</td><td>For two hours, for a week</td></tr>
-          <tr><td>During</td><td>Throughout a period</td><td>During the storm, during class</td></tr>
-          <tr><td>After</td><td>Following a time/event</td><td>After the meeting, after school</td></tr>
-          <tr><td>Before</td><td>Prior to a time/event</td><td>Before noon, before dinner</td></tr>
-          <tr><td>Between</td><td>Two persons/things</td><td>Between you and me</td></tr>
-          <tr><td>Among</td><td>More than two</td><td>Among the students</td></tr>
-          <tr><td>Of</td><td>Possession / origin</td><td>The book of mine, city of Delhi</td></tr>
-          <tr><td>About</td><td>Concerning</td><td>Talk about the project</td></tr>
-          <tr><td>From</td><td>Origin / source</td><td>From India, from Monday</td></tr>
+          <thead>
+            <tr><th>Preposition</th><th>Lexical Boundary Rule</th><th>Example</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>At</strong></td><td>Points to exact time or specific coordinates.</td><td>At 5:00 PM; at the door.</td></tr>
+            <tr><td><strong>In</strong></td><td>Indicates enclosed areas, months, years, or boundaries.</td><td>In Kolkata; in June; in the drawer.</td></tr>
+            <tr><td><strong>On</strong></td><td>Indicates flat surfaces, specific dates, or days.</td><td>On the table; on Friday; on January 15.</td></tr>
+            <tr><td><strong>Between</strong></td><td>Links exactly two people or entities.</td><td>Divide the prize <strong>between</strong> Sam and John.</td></tr>
+            <tr><td><strong>Among</strong></td><td>Links more than two people or entities.</td><td>Spread the word <strong>among</strong> the team members.</td></tr>
+            <tr><td><strong>Of</strong></td><td>Shows possession, composition, or origin boundaries.</td><td>He is proud <strong>of</strong> his score; a container <strong>of</strong> water.</td></tr>
+          </tbody>
         </table>
       </div>
-    </div>
+    </section>
 
-    <div class="section">
-      <div class="section-title">6. Redundancy</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">Avoid repeating the same idea in different words.</div>
+    <!-- 6. Redundancy & Clichés -->
+    <section class="content-section" id="redundancy">
+      <h2 class="section-heading">6. Redundancies &amp; Clichés</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Redundancy dilutes reading concentration. Clichés represent lazy expression. Omit them completely.</p>
+      
       <div class="table-wrap">
+        <h4 style="margin: 10px 18px 4px; font-family: 'Inter', sans-serif; font-size:14px; text-transform:uppercase; color: var(--accent-crimson);">Redundancies to eliminate</h4>
         <table>
-          <tr><th>Redundant (Avoid)</th><th>Precise (Use)</th></tr>
-          <tr><td>Free gift</td><td>Gift</td></tr>
-          <tr><td>Future plans ahead</td><td>Plans or Future plans</td></tr>
-          <tr><td>ATM machine</td><td>ATM (Automatic Teller Machine)</td></tr>
-          <tr><td>Close proximity</td><td>Proximity or Close by</td></tr>
-          <tr><td>Absolutely essential</td><td>Essential</td></tr>
+          <thead>
+            <tr><th>Redundant Phrase (Avoid)</th><th>Precise Phrase (Use)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="wrong">Repeat again</span></td><td><span class="correct">Repeat</span></td></tr>
+            <tr><td><span class="wrong">Free gift</span></td><td><span class="correct">Gift</span></td></tr>
+            <tr><td><span class="wrong">Advance planning</span></td><td><span class="correct">Planning</span></td></tr>
+            <tr><td><span class="wrong">ATM machine</span></td><td><span class="correct">ATM</span></td></tr>
+            <tr><td><span class="wrong">Absolutely essential</span></td><td><span class="correct">Essential</span></td></tr>
+          </tbody>
         </table>
       </div>
-    </div>
 
-    <div class="section">
-      <div class="section-title">7. Clichés — Overused Expressions</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:8px">Avoid these tired, overused phrases in formal writing:</div>
-      <div class="table-wrap">
+      <div class="table-wrap" style="margin-top: 20px;">
+        <h4 style="margin: 10px 18px 4px; font-family: 'Inter', sans-serif; font-size:14px; text-transform:uppercase; color: var(--accent-gold);">Clichés to replace</h4>
         <table>
-          <tr><th>Cliché</th><th>Better Alternative</th></tr>
-          <tr><td>Last but not least</td><td>Finally</td></tr>
-          <tr><td>In today's world</td><td>Today</td></tr>
-          <tr><td>It goes without saying</td><td>Omit it (if it goes without saying, don't say it!)</td></tr>
-          <tr><td>At the end of the day</td><td>In conclusion</td></tr>
-          <tr><td>The bottom line</td><td>In summary</td></tr>
+          <thead>
+            <tr><th>Tired Cliché (Avoid)</th><th>Refined Alternative (Use)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="wrong">At the end of the day</span></td><td><span class="correct">Ultimately / In summary</span></td></tr>
+            <tr><td><span class="wrong">Last but not least</span></td><td><span class="correct">Finally</span></td></tr>
+            <tr><td><span class="wrong">In today's world</span></td><td><span class="correct">Currently / Today</span></td></tr>
+            <tr><td><span class="wrong">Read between the lines</span></td><td><span class="correct">Infer / Subtext</span></td></tr>
+          </tbody>
         </table>
       </div>
-    </div>
+    </section>
 
-    </div>
+    <!-- 7. Practice Questions Accordions -->
+    <section class="content-section practice-section" id="practice">
+      <h2 class="section-heading">Practice Questions</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Practice exercises covering subject-verb, articles, and modifier placement errors.</p>
+      
+      <details class="accordion-item">
+        <summary class="accordion-summary">Exercise 1: Correct SVA Errors</summary>
+        <div class="accordion-content">
+          Identify and correct the SVA error in these sentences:
+          <ol style="margin-left: 20px; margin-top: 10px; line-height: 2;">
+            <li>"The team are playing their match." — <span class="correct">"The team <strong>is</strong> playing its match."</span> (Team = Singular)</li>
+            <li>"Either the teacher or the students has to sign." — <span class="correct">"Either the teacher or the students <strong>have</strong> to sign."</span> (students is plural and closer to the verb)</li>
+            <li>"A block of wood blocks are blocking the road." — <span class="correct">"A block of wood <strong>is</strong> blocking the road."</span> (Subject is "block", which is singular)</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="accordion-item">
+        <summary class="accordion-summary">Exercise 2: Correct Article Phonetics</summary>
+        <div class="accordion-content">
+          Insert the correct articles (a / an / the):
+          <ol style="margin-left: 20px; margin-top: 10px; line-height: 2;">
+            <li>"He is ___ honest scholar." — <span class="correct">"an"</span> (silent 'h', honest starts with vowel 'ah' sound)</li>
+            <li>"She studies at ___ European academy." — <span class="correct">"a"</span> (European starts with consonant 'yoo' sound)</li>
+            <li>"___ Himalayas protect our borders." — <span class="correct">"The"</span> (unique geographical entity)</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="accordion-item">
+        <summary class="accordion-summary">Exercise 3: Repair Misplaced Modifiers</summary>
+        <div class="accordion-content">
+          Correct these modifier mistakes:
+          <ol style="margin-left: 20px; margin-top: 10px; line-height: 2;">
+            <li>"Walking to the shop, the rain soaked Riya." — <span class="correct">"Walking to the shop, Riya was soaked by the rain."</span> (aligns modifier to Riya, who was walking)</li>
+            <li>"He bought a hot cup of coffee." — <span class="correct">"He bought a cup of hot coffee."</span> (the coffee is hot, not the cup itself)</li>
+          </ol>
+        </div>
+      </details>
+    </section>
+  </main>
 
   <!-- TOC SIDEBAR (Desktop) -->
   <aside class="toc-sidebar">
     <div class="toc-title">Contents</div>
-    <a href="#sva" class="toc-link">SVA</a>
-    <a href="#np-agreement" class="toc-link">NP Agreement</a>
-    <a href="#modifiers" class="toc-link">Modifiers</a>
-    <a href="#articles" class="toc-link">Articles</a>
-    <a href="#prepositions" class="toc-link">Prepositions</a>
-    <a href="#redundancy" class="toc-link">Redundancy</a>
-    <a href="#cliches" class="toc-link">Clichés</a>
+    <a href="#sva" class="toc-link">1. SVA Rules</a>
+    <a href="#np-agreement" class="toc-link">2. N-P Match</a>
+    <a href="#modifiers" class="toc-link">3. Modifiers</a>
+    <a href="#articles" class="toc-link">4. Articles</a>
+    <a href="#prepositions" class="toc-link">5. Prepositions</a>
+    <a href="#redundancy" class="toc-link">6. Redundancy</a>
+    <a href="#practice" class="toc-link">7. Practice Zone</a>
   </aside>
 
-  <script>
-    window.addEventListener('scroll', () => {
-      const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const scrolled = (window.scrollY / scrollHeight) * 100;
-      document.getElementById('progressBar').style.width = scrolled + '%';
-    });
-  </script>
+  <script src="../assets/js/premium.js"></script>
 </body>
 </html>

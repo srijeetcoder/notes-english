@@ -13,10 +13,12 @@
   <nav class="navbar">
     <a href="../index.html" class="navbar-brand">EN Notes</a>
     <div class="nav-links-desktop">
-      <a href="../units/unit-2.html" class="nav-link">Unit 2</a>
-      <a href="../units/unit-3.html" class="nav-link">Unit 3</a>
-      <a href="../units/unit-4.html" class="nav-link active">Unit 4</a>
-      <a href="../units/unit-5.html" class="nav-link">Unit 5</a>
+      <a href="unit-1.html" class="nav-unit-btn" data-short="U1"><span>Unit 1</span></a>
+      <a href="unit-2.html" class="nav-unit-btn" data-short="U2"><span>Unit 2</span></a>
+      <a href="unit-3.html" class="nav-unit-btn" data-short="U3"><span>Unit 3</span></a>
+      <a href="unit-4.html" class="nav-unit-btn" data-short="U4"><span>Unit 4</span></a>
+      <a href="unit-5.html" class="nav-unit-btn" data-short="U5"><span>Unit 5</span></a>
+      <a href="night-before.html" class="nav-unit-btn" data-short="✓"><span>Checklist</span></a>
     </div>
   </nav>
 
@@ -31,7 +33,7 @@
     <a href="night-before.html" class="sidebar-link">Revision Checklist</a>
 
     <div class="sidebar-title">Resources</div>
-    <a href="../index.html" class="sidebar-link">Home</a>
+    <a href="../index.html" class="sidebar-link">Home Dashboard</a>
   </aside>
 
   <!-- MAIN CONTENT -->
@@ -40,124 +42,229 @@
       <h1 class="page-title">Sensible Writing</h1>
       <div class="page-meta">
         <div class="meta-item">🎯 Unit 4</div>
-        <div class="meta-item">4 Sections</div>
-        <div class="meta-item">⏱️ ~30 min read</div>
+        <div class="meta-item">⏱️ ~20 min read</div>
+        <div class="meta-item">🎯 4 Sections</div>
       </div>
     </div>
 
-    <div class="unit-header">
-      <div class="unit-badge green">UNIT 4</div>
-      <div class="unit-name">Sensible Writing</div>
+    <!-- Parchment quote card -->
+    <div class="parchment-card">
+      <div class="parchment-quote">"Writing is an act of faith, not a trick of grammar."</div>
+      <div class="parchment-author">— E. B. White</div>
     </div>
 
-    <div class="section">
-      <div class="section-title">1. Four Writing Modes</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:12px">Different situations require different modes of writing. Master these four:</div>
+    <!-- Definition Highlight -->
+    <div class="definition-card">
+      <div class="definition-title">Syllabus Focus: Sensible Writing</div>
+      <p>Sensible Writing covers structural organization principles. This includes choosing appropriate functional writing modes (Describing, Defining, Classifying, and Illustrating) and crafting logically cohesive essay openings and endings.</p>
+    </div>
+
+    <!-- 1. Four Writing Modes -->
+    <section class="content-section" id="writing-modes">
+      <h2 class="section-heading">1. Four Writing Modes</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Select the writing mode that fits your specific essay purpose:</p>
       
-      <div class="section" style="margin-bottom:12px">
-        <div style="font-weight:700;color:var(--text);margin-bottom:8px">A. Describing (Descriptive Mode)</div>
-        <div style="font-size:13px;color:var(--subtle);margin-bottom:8px"><strong>Purpose:</strong> Create a vivid picture of a person, place, object, or scene using sensory details.</div>
-        <div class="highlight-bar">
-          <div style="font-weight:700;color:var(--accent);margin-bottom:6px">Example</div>
-          <div style="font-size:13px;color:var(--text)">"The evening sun cast golden rays across the vast meadow. A gentle breeze whispered through the wildflowers, creating waves of purple and yellow. The air smelled of earth after rain."</div>
+      <div class="step-list">
+        <!-- Describing -->
+        <div class="step-item">
+          <div class="step-num">A</div>
+          <div class="step-content">
+            <div class="step-title">Describing (Descriptive Mode)</div>
+            <div class="step-desc">Used to paint a vivid mental picture of a scene, object, or character using details and imagery.</div>
+            <div class="highlight-bar">
+              <div class="hl-title">Example</div>
+              <p style="font-size:13px; font-style:italic;">"The vintage library was filled with the scent of aged parchment. Golden shafts of dust-motes floated between towering mahogany bookshelves."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Defining -->
+        <div class="step-item">
+          <div class="step-num">B</div>
+          <div class="step-content">
+            <div class="step-title">Defining (Explanatory Mode)</div>
+            <div class="step-desc">Used to establish the precise meaning, boundaries, and nature of a term or concept.</div>
+            <div class="highlight-bar">
+              <div class="hl-title">Example</div>
+              <p style="font-size:13px; font-style:italic;">"Grammatical cohesion refers to the specific structural links (such as transitions and pronouns) that hold text sentences together smoothly."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Classifying -->
+        <div class="step-item">
+          <div class="step-num">C</div>
+          <div class="step-content">
+            <div class="step-title">Classifying (Categorical Mode)</div>
+            <div class="step-desc">Used to divide a broad topic into logical categories or subgroups based on shared traits.</div>
+            <div class="highlight-bar">
+              <div class="hl-title">Example</div>
+              <p style="font-size:13px; font-style:italic;">"Essays can be classified into four core formats based on theme: Narrative, Descriptive, Expository, and Persuasive."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Giving Examples -->
+        <div class="step-item">
+          <div class="step-num">D</div>
+          <div class="step-content">
+            <div class="step-title">Giving Examples (Illustrative Mode)</div>
+            <div class="step-desc">Used to support general statements or thesis claims with specific, concrete instances.</div>
+            <div class="highlight-bar">
+              <div class="hl-title">Example</div>
+              <p style="font-size:13px; font-style:italic;">"Renewable energy systems are vital for climate mitigation. For instance, solar rooftops in rural India provide clean power without grid reliance."</p>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="section" style="margin-bottom:12px">
-        <div style="font-weight:700;color:var(--text);margin-bottom:8px">B. Defining (Explanatory Mode)</div>
-        <div style="font-size:13px;color:var(--subtle);margin-bottom:8px"><strong>Purpose:</strong> Explain the meaning, nature, or characteristics of a word, concept, or idea.</div>
-        <div class="highlight-bar">
-          <div style="font-weight:700;color:var(--accent);margin-bottom:6px">Example</div>
-          <div style="font-size:13px;color:var(--text)">"Empathy is the ability to understand and share the feelings of another person. It involves recognizing emotions in others and responding with compassion, rather than simply sympathizing from a distance."</div>
-        </div>
-      </div>
-
-      <div class="section" style="margin-bottom:12px">
-        <div style="font-weight:700;color:var(--text);margin-bottom:8px">C. Classifying (Categorical Mode)</div>
-        <div style="font-size:13px;color:var(--subtle);margin-bottom:8px"><strong>Purpose:</strong> Group items into categories or types based on shared characteristics.</div>
-        <div class="highlight-bar">
-          <div style="font-weight:700;color:var(--accent);margin-bottom:6px">Example</div>
-          <div style="font-size:13px;color:var(--text)">"Novels can be classified into three main genres: fantasy, mystery, and romance. Fantasy novels create imaginative worlds. Mystery novels focus on solving a puzzle. Romance novels center on relationships between characters."</div>
-        </div>
-      </div>
-
-      <div class="section">
-        <div style="font-weight:700;color:var(--text);margin-bottom:8px">D. Giving Examples (Illustrative Mode)</div>
-        <div style="font-size:13px;color:var(--subtle);margin-bottom:8px"><strong>Purpose:</strong> Support a main idea or concept with specific, relevant examples.</div>
-        <div class="highlight-bar">
-          <div style="font-weight:700;color:var(--accent);margin-bottom:6px">Example</div>
-          <div style="font-size:13px;color:var(--text)">"Renewable energy sources are increasingly important. For example, solar panels convert sunlight into electricity in homes across the world. Similarly, wind turbines in coastal regions generate power from wind energy. These alternatives reduce our dependence on fossil fuels."</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="section">
-      <div class="section-title">2. Introduction Structure</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:12px">A strong introduction should include these elements:</div>
+    <!-- 2. Introduction Structure -->
+    <section class="content-section" id="intro">
+      <h2 class="section-heading">2. Introduction Structure (Essay)</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">A robust introductory paragraph sets the logical blueprint for the entire essay. It must include three elements:</p>
+      
       <div class="table-wrap">
         <table>
-          <tr><th>Element</th><th>What to Include</th><th>Example</th></tr>
-          <tr><td><strong>Hook</strong></td><td>Catch reader's attention with a quote, question, or interesting fact</td><td>"Did you know that 80% of ocean plastic comes from land?"</td></tr>
-          <tr><td><strong>Context</strong></td><td>Provide background information on the topic</td><td>"Plastic pollution is a global environmental crisis."</td></tr>
-          <tr><td><strong>Thesis Statement</strong></td><td>State your main argument or purpose clearly</td><td>"We must reduce plastic consumption to save our oceans."</td></tr>
+          <thead>
+            <tr><th>Introduction Element</th><th>Lexical Purpose</th><th>Constructed Example</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Hook</strong></td>
+              <td>Captures reader attention immediately (using quotes, facts, or questions).</td>
+              <td>"Can machines think? This question was posed by Alan Turing in 1950."</td>
+            </tr>
+            <tr>
+              <td><strong>2. Context</strong></td>
+              <td>Provides relevant background information on the topic.</td>
+              <td>"Today, Artificial Intelligence is transitioning from computational laboratories into everyday human work."</td>
+            </tr>
+            <tr>
+              <td><strong>3. Thesis Statement</strong></td>
+              <td>Clearly states your central argument and structural directions.</td>
+              <td>"While AI drives administrative efficiency, we must implement regulations to protect human labor."</td>
+            </tr>
+          </tbody>
         </table>
       </div>
-      <div class="highlight-bar" style="margin-top:12px">
-        <div style="font-weight:700;color:var(--accent);margin-bottom:6px">Introduction Length Guideline</div>
-        <div style="font-size:13px;color:var(--text)">In a 10-mark essay, the introduction should be <strong>40-50 words</strong> — substantial enough to establish the topic but concise enough to leave room for body paragraphs.</div>
-      </div>
-    </div>
 
-    <div class="section">
-      <div class="section-title">3. Conclusion Structure</div>
-      <div style="font-size:13px;color:var(--subtle);margin-bottom:12px">A strong conclusion should include these elements:</div>
+      <div class="highlight-bar purple">
+        <div class="hl-title purple">Length Guideline (10-Mark Essay)</div>
+        <p style="font-size:13px; color: var(--text-secondary);">Keep the introduction restricted to <strong>40-50 words</strong>. It must be concise, punchy, and map the key layout of the essay directly.</p>
+      </div>
+    </section>
+
+    <!-- 3. Conclusion Structure -->
+    <section class="content-section" id="conclusion">
+      <h2 class="section-heading">3. Conclusion Structure (Essay)</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">The conclusion closes the argument without adding any new points. It must contain these parts:</p>
+      
       <div class="table-wrap">
         <table>
-          <tr><th>Element</th><th>What to Include</th><th>Example</th></tr>
-          <tr><td><strong>Restatement</strong></td><td>Restate your thesis in different words (do not copy it)</td><td>"Reducing plastic use is essential for environmental preservation."</td></tr>
-          <tr><td><strong>Summary</strong></td><td>Briefly summarize the key points from body paragraphs</td><td>"We have seen that plastic harms wildlife, pollutes oceans, and remains in landfills for centuries."</td></tr>
-          <tr><td><strong>Broader Impact</strong></td><td>Discuss the larger significance or implications of your argument</td><td>"Small individual actions, when multiplied globally, can create significant environmental change."</td></tr>
-          <tr><td><strong>Call to Action</strong></td><td>Inspire the reader to think or act differently</td><td>"The choice to protect our planet starts with each one of us today."</td></tr>
+          <thead>
+            <tr><th>Conclusion Element</th><th>Lexical Purpose</th><th>Example</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Restatement</strong></td>
+              <td>Restates the thesis in a fresh, slightly modified phrasing.</td>
+              <td>"Ultimately, regulating AI is necessary for a balanced human-centric economy."</td>
+            </tr>
+            <tr>
+              <td><strong>2. Summary</strong></td>
+              <td>Summarizes the primary points explored in your body paragraphs.</td>
+              <td>"We must balance automation's efficiency with ethical labor protection."</td>
+            </tr>
+            <tr>
+              <td><strong>3. Broader Impact</strong></td>
+              <td>Expands the significance to a global context or future outlook.</td>
+              <td>"Ensuring economic stability protects communities from sudden disruption."</td>
+            </tr>
+            <tr>
+              <td><strong>4. Call to Action</strong></td>
+              <td>Leaves the reader with a final, lingering thought or question.</td>
+              <td>"The responsibility to shape an ethical technological future belongs to us today."</td>
+            </tr>
+          </tbody>
         </table>
       </div>
-      <div class="highlight-bar" style="margin-top:12px">
-        <div style="font-weight:700;color:var(--accent);margin-bottom:6px">Conclusion Length Guideline</div>
-        <div style="font-size:13px;color:var(--text)">In a 10-mark essay, the conclusion should be <strong>30-40 words</strong> — brief but impactful, leaving the reader with a clear takeaway.</div>
-      </div>
-    </div>
 
-    <div class="section">
-      <div class="section-title">4. Quick Writing Checklist</div>
+      <div class="highlight-bar">
+        <div class="hl-title">Length Guideline (10-Mark Essay)</div>
+        <p style="font-size:13px; color: var(--text-secondary);">Keep the conclusion restricted to <strong>30-40 words</strong>. Deliver a strong final takeaway without repeating points verbatim.</p>
+      </div>
+    </section>
+
+    <!-- 4. Quick Writing Checklist -->
+    <section class="content-section" id="checklist">
+      <h2 class="section-heading">4. Quick Essay Draft Checklist</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Before finalizing your essay drafts under exam conditions, verify these items:</p>
+      
       <div class="table-wrap">
         <table>
-          <tr><th>Before Submitting, Ask Yourself:</th></tr>
-          <tr><td>✓ Is my thesis clear and specific?</td></tr>
-          <tr><td>✓ Does each body paragraph support my main idea?</td></tr>
-          <tr><td>✓ Have I used examples or evidence to back up my claims?</td></tr>
-          <tr><td>✓ Is my introduction engaging and my conclusion memorable?</td></tr>
-          <tr><td>✓ Have I checked for spelling, grammar, and punctuation errors?</td></tr>
-          <tr><td>✓ Does my writing flow logically from one idea to the next?</td></tr>
+          <thead>
+            <tr><th>Structural Audit Checks</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>✓ Does the introduction contain a clear thesis statement?</td></tr>
+            <tr><td>✓ Does each body paragraph start with a distinct topic sentence?</td></tr>
+            <tr><td>✓ Are transition words used to connect ideas smoothly?</td></tr>
+            <tr><td>✓ Does the conclusion summarize without bringing in new arguments?</td></tr>
+            <tr><td>✓ Have redundancies (e.g. "repeat again") been completely removed?</td></tr>
+            <tr><td>✓ Are punctuation boundaries (commas, periods) correctly defined?</td></tr>
+          </tbody>
         </table>
       </div>
-    </div>
+    </section>
 
-    </div>
+    <!-- 5. Practice Questions Accordions -->
+    <section class="content-section practice-section" id="practice">
+      <h2 class="section-heading">Practice Questions</h2>
+      <p style="margin-bottom: var(--space-md); color: var(--text-secondary);">Solve these exercises to verify your sensible writing structural layout.</p>
+      
+      <details class="accordion-item">
+        <summary class="accordion-summary">Exercise 1: Determine the Writing Mode</summary>
+        <div class="accordion-content">
+          Identify which of the four writing modes is represented by each statement:
+          <ol style="margin-left: 20px; margin-top: 10px; line-height: 2;">
+            <li>"Computers can be divided into micro, mini, mainframes, and supercomputers based on size." — <span class="correct">Classifying Mode</span></li>
+            <li>"The screen flickered with a bright blue light, casting deep shadows." — <span class="correct">Describing Mode</span></li>
+            <li>"Photosynthesis is the process by which green plants turn carbon dioxide into energy." — <span class="correct">Defining Mode</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="accordion-item">
+        <summary class="accordion-summary">Exercise 2: Audit an Introduction Paragraph</summary>
+        <div class="accordion-content">
+          Read this introduction: <em>"Plastic pollution is a big problem. Many oceans are dirty. We should stop plastic because it hurts turtles."</em> <br><br>
+          <strong>Audit Critique:</strong> <br>
+          This introduction is weak. It lacks a strong <strong>Hook</strong> to grab attention. The <strong>Context</strong> is overly simple, and the <strong>Thesis</strong> lacks structural directions. <br>
+          <span class="correct">Better Revision:</span> <span style="font-style: italic;">"With over eight million tons of plastic dumped into our oceans annually, plastic pollution has become a global crisis. The massive disruption to marine ecosystems requires immediate global intervention. We must ban single-use plastics to preserve marine biodiversity."</span>
+        </div>
+      </details>
+
+      <details class="accordion-item">
+        <summary class="accordion-summary">Exercise 3: Draft a Conclusion</summary>
+        <div class="accordion-content">
+          Draft a conclusion paragraph on the topic: <strong>"The Impact of Online Learning"</strong>.<br><br>
+          <span class="correct">Sample Answer:</span> <span style="font-style: italic;">"Ultimately, online learning offers unmatched educational accessibility but requires disciplined self-regulation to succeed. While it bridges geographical divides, we must address technological gaps to make it equitable. The digital classroom has redefined modern learning, and we must make it work for all students."</span>
+        </div>
+      </details>
+    </section>
+  </main>
 
   <!-- TOC SIDEBAR (Desktop) -->
   <aside class="toc-sidebar">
     <div class="toc-title">Contents</div>
-    <a href="#writing-modes" class="toc-link">Writing Modes</a>
-    <a href="#intro" class="toc-link">Introduction</a>
-    <a href="#conclusion" class="toc-link">Conclusion</a>
-    <a href="#checklist" class="toc-link">Checklist</a>
+    <a href="#writing-modes" class="toc-link">1. Writing Modes</a>
+    <a href="#intro" class="toc-link">2. Introduction</a>
+    <a href="#conclusion" class="toc-link">3. Conclusion</a>
+    <a href="#checklist" class="toc-link">4. Draft Audit</a>
+    <a href="#practice" class="toc-link">5. Practice Zone</a>
   </aside>
 
-  <script>
-    window.addEventListener('scroll', () => {
-      const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const scrolled = (window.scrollY / scrollHeight) * 100;
-      document.getElementById('progressBar').style.width = scrolled + '%';
-    });
-  </script>
+  <script src="../assets/js/premium.js"></script>
 </body>
 </html>
