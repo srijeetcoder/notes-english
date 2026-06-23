@@ -1,18 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Last-Night Revision Checklist</title>
-<link rel="stylesheet" href="../assets/styles/dark.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Revision Checklist</title>
+  <link rel="stylesheet" href="../assets/styles/premium.css">
 </head>
 <body>
-  <div class="page">
-    <div class="site-nav">
-      <div class="site-title">Last-Night Checklist</div>
-      <div class="nav-links">
-        <a href="../index.html">Home</a>
-        <a href="unit-1.html">Unit 1</a>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="../index.html" class="navbar-brand">EN Notes</a>
+    <div class="nav-links-desktop">
+      <a href="../units/unit-4.html" class="nav-link">Unit 4</a>
+      <a href="../units/unit-5.html" class="nav-link">Unit 5</a>
+      <a href="../units/night-before.html" class="nav-link active">Checklist</a>
+    </div>
+  </nav>
+
+  <!-- SIDEBAR (Desktop) -->
+  <aside class="sidebar">
+    <div class="sidebar-title">Units</div>
+    <a href="unit-1.html" class="sidebar-link">Vocabulary Building</a>
+    <a href="unit-2.html" class="sidebar-link">Writing Skills</a>
+    <a href="unit-3.html" class="sidebar-link">Common Errors</a>
+    <a href="unit-4.html" class="sidebar-link">Sensible Writing</a>
+    <a href="unit-5.html" class="sidebar-link">Practice & Formats</a>
+    <a href="night-before.html" class="sidebar-link active">Revision Checklist</a>
+
+    <div class="sidebar-title">Resources</div>
+    <a href="../index.html" class="sidebar-link">Home</a>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <div class="page-header">
+      <h1 class="page-title">Revision Checklist</h1>
+      <div class="page-meta">
+        <div class="meta-item">✅ Final Review</div>
+        <div class="meta-item">24 Topics</div>
+        <div class="meta-item">⏱️ ~15 min check</div>
       </div>
     </div>
 
@@ -93,6 +121,22 @@
       <div style="font-size:13px;color:var(--text);line-height:1.6">Attempt one complete previous-year paper under timed exam conditions on the day before the exam. This will boost your confidence and help you manage time effectively during the actual examination.</div>
     </div>
 
-  </div>
+  <!-- TOC SIDEBAR (Desktop) -->
+  <aside class="toc-sidebar">
+    <div class="toc-title">Contents</div>
+    <a href="#unit1" class="toc-link">Unit 1</a>
+    <a href="#unit2" class="toc-link">Unit 2</a>
+    <a href="#unit3" class="toc-link">Unit 3</a>
+    <a href="#unit4" class="toc-link">Unit 4</a>
+    <a href="#unit5" class="toc-link">Unit 5</a>
+  </aside>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const scrolled = (window.scrollY / scrollHeight) * 100;
+      document.getElementById('progressBar').style.width = scrolled + '%';
+    });
+  </script>
 </body>
 </html>

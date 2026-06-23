@@ -1,19 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Unit 4 — Sensible Writing</title>
-<link rel="stylesheet" href="../assets/styles/dark.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Unit 4 — Sensible Writing</title>
+  <link rel="stylesheet" href="../assets/styles/premium.css">
 </head>
 <body>
-  <div class="page">
-    <div class="site-nav">
-      <div class="site-title">Unit 4 — Sensible Writing</div>
-      <div class="nav-links">
-        <a href="../index.html">Home</a>
-        <a href="unit-3.html">Unit 3</a>
-        <a href="unit-5.html">Unit 5</a>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="../index.html" class="navbar-brand">EN Notes</a>
+    <div class="nav-links-desktop">
+      <a href="../units/unit-2.html" class="nav-link">Unit 2</a>
+      <a href="../units/unit-3.html" class="nav-link">Unit 3</a>
+      <a href="../units/unit-4.html" class="nav-link active">Unit 4</a>
+      <a href="../units/unit-5.html" class="nav-link">Unit 5</a>
+    </div>
+  </nav>
+
+  <!-- SIDEBAR (Desktop) -->
+  <aside class="sidebar">
+    <div class="sidebar-title">Units</div>
+    <a href="unit-1.html" class="sidebar-link">Vocabulary Building</a>
+    <a href="unit-2.html" class="sidebar-link">Writing Skills</a>
+    <a href="unit-3.html" class="sidebar-link">Common Errors</a>
+    <a href="unit-4.html" class="sidebar-link active">Sensible Writing</a>
+    <a href="unit-5.html" class="sidebar-link">Practice & Formats</a>
+    <a href="night-before.html" class="sidebar-link">Revision Checklist</a>
+
+    <div class="sidebar-title">Resources</div>
+    <a href="../index.html" class="sidebar-link">Home</a>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <div class="page-header">
+      <h1 class="page-title">Sensible Writing</h1>
+      <div class="page-meta">
+        <div class="meta-item">🎯 Unit 4</div>
+        <div class="meta-item">4 Sections</div>
+        <div class="meta-item">⏱️ ~30 min read</div>
       </div>
     </div>
 
@@ -113,8 +141,23 @@
       </div>
     </div>
 
-    <div class="divider"></div>
-    <p style="color:var(--subtle);margin-top:8px">Back to <a href="../index.html">Home</a></p>
-  </div>
+    </div>
+
+  <!-- TOC SIDEBAR (Desktop) -->
+  <aside class="toc-sidebar">
+    <div class="toc-title">Contents</div>
+    <a href="#writing-modes" class="toc-link">Writing Modes</a>
+    <a href="#intro" class="toc-link">Introduction</a>
+    <a href="#conclusion" class="toc-link">Conclusion</a>
+    <a href="#checklist" class="toc-link">Checklist</a>
+  </aside>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const scrolled = (window.scrollY / scrollHeight) * 100;
+      document.getElementById('progressBar').style.width = scrolled + '%';
+    });
+  </script>
 </body>
 </html>
