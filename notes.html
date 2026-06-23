@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English HM-HU201 — Exam Ready Notes</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:#F4F2FB;color:#1a1a2e;min-height:100vh;padding:2rem 1rem}
+  .page{max-width:780px;margin:0 auto}
+
+  /* Cover */
+  .cover{background:linear-gradient(135deg,#534AB7 0%,#3C3489 55%,#26215C 100%);border-radius:20px;padding:2.5rem 2rem 2rem;margin-bottom:2rem;position:relative;overflow:hidden}
+  .cover::before{content:'';position:absolute;top:-50px;right:-50px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,0.06)}
+  .cover-label{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#AFA9EC;margin-bottom:8px}
+  .cover-title{font-size:30px;font-weight:700;color:#fff;line-height:1.25;margin-bottom:6px}
+  .cover-sub{font-size:14px;color:#CEBBF6;margin-bottom:1.5rem}
+  .cover-pills{display:flex;flex-wrap:wrap;gap:8px}
+  .cpill{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.2);border-radius:20px;padding:5px 14px;font-size:12px;color:#EEEDFE}
+
+  /* TOC */
+  .toc{background:#fff;border-radius:14px;padding:1.5rem;margin-bottom:2rem;border:1px solid #E5E0F8;box-shadow:0 2px 12px rgba(83,74,183,0.08)}
+  .toc-title{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#9990CC;margin-bottom:14px;font-weight:600}
+  .toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .toc-item{display:flex;align-items:center;gap:8px;color:#444;font-size:13px;padding:6px 8px;border-radius:7px}
+  .toc-num{background:#EEEDFE;color:#534AB7;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:600;flex-shrink:0;min-width:24px;text-align:center}
+
+  /* Units */
+  .unit-header{display:flex;align-items:center;gap:12px;margin:2.5rem 0 1.2rem}
+  .unit-badge{background:#534AB7;color:#fff;font-size:11px;font-weight:600;padding:5px 12px;border-radius:7px;letter-spacing:0.5px;white-space:nowrap}
+  .unit-name{font-size:20px;font-weight:700;color:#26215C}
+  .unit-badge.green{background:#3B6D11}
+  .unit-badge.amber{background:#854F0B}
+  .unit-badge.teal{background:#0F6E56}
+  .unit-badge.red{background:#791F1F}
+
+  /* Section */
+  .section{margin-bottom:1.6rem}
+  .section-head{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+  .dot{width:8px;height:8px;border-radius:50%;background:#534AB7;flex-shrink:0}
+  .section-title{font-size:15px;font-weight:600;color:#26215C}
+
+  /* Cards */
+  .card{background:#fff;border:1px solid #EAE6FA;border-radius:12px;padding:1rem 1.25rem;margin-bottom:10px}
+  .card-p{border-left:3px solid #534AB7}
+  .card-g{border-left:3px solid #3B6D11}
+  .card-a{border-left:3px solid #BA7517}
+  .card-r{border-left:3px solid #A32D2D}
+  .card-t{border-left:3px solid #0F6E56}
+  .card-b{border-left:3px solid #185FA5}
+
+  /* Grid layouts */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+
+  /* Tables */
+  .table-wrap{overflow-x:auto;border-radius:10px;border:1px solid #EAE6FA;margin-bottom:10px;background:#fff}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th{background:#F4F2FB;color:#534AB7;font-weight:600;text-align:left;padding:9px 14px;border-bottom:1px solid #EAE6FA;white-space:nowrap;font-size:12px;letter-spacing:0.3px}
+  td{padding:8px 14px;border-bottom:1px solid #F0EDF9;color:#333;vertical-align:top}
+  tr:last-child td{border-bottom:none}
+
+  /* Pills */
+  .pill{display:inline-block;padding:3px 10px;border-radius:20px;font-size:12px;font-weight:600;margin:2px}
+  .pill-p{background:#EEEDFE;color:#3C3489}
+  .pill-g{background:#EAF3DE;color:#27500A}
+  .pill-a{background:#FAEEDA;color:#633806}
+  .pill-r{background:#FCEBEB;color:#791F1F}
+  .pill-t{background:#E1F5EE;color:#085041}
+  .pill-b{background:#E6F1FB;color:#0C447C}
+  .pill-gray{background:#F1EFE8;color:#444441}
+
+  /* Labels */
+  .ex-label{font-size:10px;text-transform:uppercase;letter-spacing:1.2px;color:#9990CC;margin-bottom:6px;font-weight:600}
+  .ex-label.green{color:#3B6D11}
+  .ex-label.red{color:#A32D2D}
+  .ex-label.amber{color:#BA7517}
+  .ex-label.teal{color:#0F6E56}
+
+  /* Vocab pairs */
+  .vocab-pair{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:13px;border-bottom:1px solid #F0EDF9}
+  .vocab-pair:last-child{border-bottom:none}
+  .vword{font-weight:600;min-width:100px;color:#26215C}
+  .arrow{color:#534AB7;font-weight:600}
+
+  /* Formula boxes */
+  .formula-box{background:#EEEDFE;border-radius:9px;padding:10px 14px;margin:8px 0;font-size:13px;color:#3C3489;border:1px solid #AFA9EC}
+  .formula-title{font-size:10px;color:#534AB7;font-weight:700;margin-bottom:4px;text-transform:uppercase;letter-spacing:1px}
+  .formula-box.green{background:#EAF3DE;border-color:#97C459;color:#27500A}
+  .formula-box.amber{background:#FAEEDA;border-color:#EF9F27;color:#633806}
+
+  /* Correct / Wrong */
+  .correct{color:#2D5A0F;font-weight:600}
+  .wrong{color:#A32D2D;text-decoration:line-through;opacity:0.75}
+
+  /* Example box */
+  .example-box{background:#F7F5FE;border-radius:8px;padding:10px 14px;margin:6px 0;font-size:13px}
+
+  /* Rule rows */
+  .rule-row{display:flex;align-items:center;gap:10px;padding:5px 0;border-bottom:1px solid #F0EDF9;font-size:13px}
+  .rule-row:last-child{border-bottom:none}
+  .rule-from{color:#888;min-width:130px}
+  .rule-to{color:#26215C;font-weight:600}
+  .chevron{color:#534AB7;font-size:16px;font-weight:700}
+
+  /* FANBOYS */
+  .fanboys{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+  .fboy{background:#534AB7;color:#fff;border-radius:7px;padding:5px 12px;font-size:13px;font-weight:600}
+
+  /* Star box */
+  .star-box{background:#FFFBF3;border-radius:10px;padding:1rem 1.25rem;border:1px solid #EF9F27;margin:10px 0}
+  .star-title{font-size:11px;color:#BA7517;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
+
+  /* Highlight bar */
+  .highlight-bar{background:#EAF3DE;border-radius:10px;padding:1.25rem 1.5rem;margin-bottom:1rem;border:1px solid #C0DD97}
+  .highlight-bar.purple{background:#EEEDFE;border-color:#AFA9EC}
+  .hl-title{font-size:13px;font-weight:700;color:#3B6D11;margin-bottom:10px}
+  .hl-title.purple{color:#534AB7}
+
+  /* Checklist */
+  .checklist{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:5px}
+  .checklist li{font-size:13px;color:#333;display:flex;align-items:flex-start;gap:7px;padding:4px 0}
+  .checklist li::before{content:'✓';color:#3B6D11;font-weight:700;font-size:14px;flex-shrink:0;margin-top:1px}
+
+  /* Step circles */
+  .step-row{display:flex;align-items:flex-start;gap:14px;padding:10px 0;border-bottom:1px solid #F0EDF9}
+  .step-row:last-child{border-bottom:none}
+  .step-circle{border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;flex-shrink:0}
+  .step-title{font-weight:600;font-size:14px;margin-bottom:2px}
+  .step-sub{font-size:12px;color:#666}
+
+  /* Divider */
+  .divider{height:1px;background:linear-gradient(to right,transparent,#D0C8F0,transparent);margin:2.5rem 0}
+
+  /* Info tag */
+  .info-tag{background:#E6F1FB;border-radius:8px;padding:8px 14px;font-size:12px;color:#185FA5;margin-top:10px;border:1px solid #B5D4F4}
+
+  /* Footer note */
+  .footer-note{background:#EEEDFE;border-radius:12px;padding:1rem 1.5rem;text-align:center;border:1px solid #AFA9EC;margin-top:1rem}
+  .footer-note p{font-size:13px;color:#3C3489;font-weight:600}
+
+  @media(max-width:540px){
+    .grid2,.grid3,.toc-grid,.checklist{grid-template-columns:1fr}
+    .cover-title{font-size:22px}
+    body{padding:1rem 0.5rem}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-label">MAKAUT · HM-HU201 · All Units</div>
+  <div class="cover-title">English Language &<br>Writing Skills</div>
+  <div class="cover-sub">Complete Exam-Ready Notes · Units 1–5</div>
+  <div class="cover-pills">
+    <div class="cpill">Unit 1 — Vocabulary</div>
+    <div class="cpill">Unit 2 — Writing</div>
+    <div class="cpill">Unit 3 — Errors</div>
+    <div class="cpill">Unit 4 — Sensible Writing</div>
+    <div class="cpill">Unit 5 — Practice & Formats</div>
+  </div>
+</div>
+
+<!-- TOC -->
+<div class="toc">
+  <div class="toc-title">Table of Contents</div>
+  <div class="toc-grid">
+    <div class="toc-item"><span class="toc-num">1</span> Word Formation Methods</div>
+    <div class="toc-item"><span class="toc-num">2</span> Root Words, Prefixes & Suffixes</div>
+    <div class="toc-item"><span class="toc-num">3</span> Synonyms, Antonyms & Acronyms</div>
+    <div class="toc-item"><span class="toc-num">4</span> Sentence Types & FANBOYS</div>
+    <div class="toc-item"><span class="toc-num">5</span> Active vs Passive Voice</div>
+    <div class="toc-item"><span class="toc-num">6</span> Direct & Indirect Narration</div>
+    <div class="toc-item"><span class="toc-num">7</span> Common Grammar Errors</div>
+    <div class="toc-item"><span class="toc-num">8</span> Writing Formats (Letter, CV, Email)</div>
+    <div class="toc-item"><span class="toc-num">9</span> Essay & Précis Writing</div>
+    <div class="toc-item"><span class="toc-num">10</span> Last-Night Revision Checklist</div>
+  </div>
+</div>
+
+<!-- ==================== UNIT 1 ==================== -->
+<div class="unit-header">
+  <div class="unit-badge">UNIT 1</div>
+  <div class="unit-name">Vocabulary Building</div>
+</div>
+
+<!-- Word Formation -->
+<div class="section">
+  <div class="section-head"><div class="dot"></div><div class="section-title">A. Word Formation Methods</div></div>
+  <div class="grid2">
+    <div class="card card-p">
+      <div class="ex-label">Compounding</div>
+      <div style="font-size:12px;color:#666;margin-bottom:8px">Two or more words combine into one</div>
+      <div class="vocab-pair"><span class="vword">Blackboard</span><span style="color:#999">Black + Board</span></div>
+      <div class="vocab-pair"><span class="vword">Toothpaste</span><span style="color:#999">Tooth + Paste</span></div>
+      <div class="vocab-pair"><span class="vword">Smartphone</span><span style="color:#999">Smart + Phone</span></div>
+      <div class="vocab-pair"><span class="vword">Football</span><span style="color:#999">Foot + Ball</span></div>
+      <div style="margin-top:10px">
+        <div style="font-size:11px;color:#9990CC;margin-bottom:5px;font-weight:600">TYPES</div>
+        <div style="font-size:12px;color:#444;line-height:1.8">Noun + Noun → Football<br>Adj + Noun → Blackboard<br>Verb + Noun → Swimming pool</div>
+      </div>
+    </div>
+    <div class="card card-t">
+      <div class="ex-label teal">Back Formation</div>
+      <div style="font-size:12px;color:#666;margin-bottom:8px">Remove a prefix or suffix from a word</div>
+      <div class="vocab-pair"><span class="vword">Editor</span><span class="arrow">→</span><span style="color:#0F6E56;font-weight:600">Edit</span></div>
+      <div class="vocab-pair"><span class="vword">Donation</span><span class="arrow">→</span><span style="color:#0F6E56;font-weight:600">Donate</span></div>
+      <div class="vocab-pair"><span class="vword">Television</span><span class="arrow">→</span><span style="color:#0F6E56;font-weight:600">Televise</span></div>
+      <div class="vocab-pair"><span class="vword">Burglar</span><span class="arrow">→</span><span style="color:#0F6E56;font-weight:600">Burgle</span></div>
+    </div>
+    <div class="card card-a">
+      <div class="ex-label amber">Clipping</div>
+      <div style="font-size:12px;color:#666;margin-bottom:8px">Shorten a longer word</div>
+      <div class="vocab-pair"><span class="vword">Advertisement</span><span class="arrow">→</span><span style="color:#BA7517;font-weight:600">Ad</span></div>
+      <div class="vocab-pair"><span class="vword">Laboratory</span><span class="arrow">→</span><span style="color:#BA7517;font-weight:600">Lab</span></div>
+      <div class="vocab-pair"><span class="vword">Examination</span><span class="arrow">→</span><span style="color:#BA7517;font-weight:600">Exam</span></div>
+      <div class="vocab-pair"><span class="vword">Influenza</span><span class="arrow">→</span><span style="color:#BA7517;font-weight:600">Flu</span></div>
+      <div class="vocab-pair"><span class="vword">Telephone</span><span class="arrow">→</span><span style="color:#BA7517;font-weight:600">Phone</span></div>
+    </div>
+    <div class="card card-r">
+      <div class="ex-label red">Blending</div>
+      <div style="font-size:12px;color:#666;margin-bottom:8px">Merge parts of two words together</div>
+      <div class="vocab-pair"><span class="vword">Brunch</span><span style="color:#999">Breakfast + Lunch</span></div>
+      <div class="vocab-pair"><span class="vword">Smog</span><span style="color:#999">Smoke + Fog</span></div>
+      <div class="vocab-pair"><span class="vword">Motel</span><span style="color:#999">Motor + Hotel</span></div>
+      <div class="vocab-pair"><span class="vword">Infotainment</span><span style="color:#999">Info + Entertainment</span></div>
+      <div class="vocab-pair"><span class="vword">Webinar</span><span style="color:#999">Web + Seminar</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Root Words -->
+<div class="section">
+  <div class="section-head"><div class="dot"></div><div class="section-title">B. Root Words — Greek & Latin Origins</div></div>
+  <div class="table-wrap">
+    <table>
+      <tr><th>Root</th><th>Meaning</th><th>Examples</th></tr>
+      <tr><td><span class="pill pill-p">Bio</span></td><td>Life</td><td>Biology, Biodiversity, Biography</td></tr>
+      <tr><td><span class="pill pill-p">Geo</span></td><td>Earth</td><td>Geography, Geology, Geometry</td></tr>
+      <tr><td><span class="pill pill-p">Tele</span></td><td>Far / Distance</td><td>Telephone, Television, Telescope</td></tr>
+      <tr><td><span class="pill pill-p">Aqua</span></td><td>Water</td><td>Aquarium, Aquatic, Aqueduct</td></tr>
+      <tr><td><span class="pill pill-p">Chron</span></td><td>Time</td><td>Chronology, Chronological, Chronicle</td></tr>
+      <tr><td><span class="pill pill-p">Graph</span></td><td>Write / Record</td><td>Autograph, Photography, Paragraph</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- Prefixes & Suffixes -->
+<div class="section">
+  <div class="section-head"><div class="dot"></div><div class="section-title">C. Prefixes & Suffixes</div></div>
+  <div class="grid2">
+    <div>
+      <div style="font-size:11px;color:#534AB7;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">Prefixes — Added Before the Word</div>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Prefix</th><th>Meaning</th><th>Example</th></tr>
+          <tr><td><span class="pill pill-b">Un-</span></td><td>Not</td><td>Unhappy</td></tr>
+          <tr><td><span class="pill pill-b">Re-</span></td><td>Again</td><td>Rewrite</td></tr>
+          <tr><td><span class="pill pill-b">Dis-</span></td><td>Opposite</td><td>Disagree</td></tr>
+          <tr><td><span class="pill pill-b">Mis-</span></td><td>Wrong</td><td>Misunderstand</td></tr>
+          <tr><td><span class="pill pill-b">Anti-</span></td><td>Against</td><td>Antibiotic</td></tr>
+          <tr><td><span class="pill pill-b">Inter-</span></td><td>Between</td><td>International</td></tr>
+        </table>
+      </div>
+    </div>
+    <div>
+      <div style="font-size:11px;color:#0F6E56;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">Suffixes — Added After the Word</div>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Suffix</th><th>Meaning</th><th>Example</th></tr>
+          <tr><td><span class="pill pill-t">-ness</span></td><td>State of being</td><td>Happiness</td></tr>
+          <tr><td><span class="pill pill-t">-ment</span></td><td>Result / action</td><td>Development</td></tr>
+          <tr><td><span class="pill pill-t">-tion</span></td><td>Action / process</td><td>Education</td></tr>
+          <tr><td><span class="pill pill-t">-able</span></td><td>Capable of</td><td>Comfortable</td></tr>
+          <tr><td><span class="pill pill-t">-ly</span></td><td>In a manner</td><td>Quickly</td></tr>
+          <tr><td><span class="pill pill-t">-ful</span></td><td>Full of</td><td>Helpful</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Synonyms, Antonyms, Acronyms -->
+<div class="section">
+  <div class="section-head"><div class="dot"></div><div class="section-title">D. Synonyms, Antonyms & Acronyms</div></div>
+  <div class="grid2">
+    <div class="card card-g">
+      <div class="ex-label green">Synonyms — Similar Meaning</div>
+      <div class="vocab-pair"><span class="vword">Big</span><span class="arrow">→</span><span>Large</span></div>
+      <div class="vocab-pair"><span class="vword">Small</span><span class="arrow">→</span><span>Tiny</span></div>
+      <div class="vocab-pair"><span class="vword">Happy</span><span class="arrow">→</span><span>Joyful</span></div>
+      <div class="vocab-pair"><span class="vword">Quick</span><span class="arrow">→</span><span>Fast</span></div>
+      <div class="vocab-pair"><span class="vword">Begin</span><span class="arrow">→</span><span>Start</span></div>
+    </div>
+    <div class="card card-r">
+      <div class="ex-label red">Antonyms — Opposite Meaning</div>
+      <div class="vocab-pair"><span class="vword">Hot</span><span class="arrow">→</span><span>Cold</span></div>
+      <div class="vocab-pair"><span class="vword">Accept</span><span class="arrow">→</span><span>Reject</span></div>
+      <div class="vocab-pair"><span class="vword">Success</span><span class="arrow">→</span><span>Failure</span></div>
+      <div class="vocab-pair"><span class="vword">Increase</span><span class="arrow">→</span><span>Decrease</span></div>
+      <div class="vocab-pair"><span class="vword">Ancient</span><span class="arrow">→</span><span>Modern</span></div>
+    </div>
+  </div>
+  <div class="highlight-bar purple" style="margin-top:10px">
+    <div class="hl-title purple">Common Acronyms — First Letters of a Phrase</div>
+    <div style="display:flex;flex-wrap:wrap;gap:6px">
+      <span class="pill pill-p">NASA</span><span class="pill pill-p">ISRO</span><span class="pill pill-p">ATM</span><span class="pill pill-p">Wi-Fi</span><span class="pill pill-p">PIN</span><span class="pill pill-p">SIM</span><span class="pill pill-p">CPU</span><span class="pill pill-p">RAM</span>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ==================== UNIT 2 ==================== -->
+<div class="unit-header">
+  <div class="unit-badge amber">UNIT 2</div>
+  <div class="unit-name">Basic Writing Skills</div>
+</div>
+
+<!-- Sentence Types -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#BA7517"></div><div class="section-title">A. Three Types of Sentences</div></div>
+  <div class="grid3">
+    <div class="card card-p">
+      <div class="ex-label">Simple Sentence</div>
+      <div style="font-size:12px;color:#666;margin-bottom:6px">One independent clause. Complete thought with one subject and verb.</div>
+      <div style="font-size:13px;font-style:italic;color:#26215C;background:#F7F5FE;padding:7px 10px;border-radius:6px">"She studies daily."</div>
+    </div>
+    <div class="card card-t">
+      <div class="ex-label teal">Compound Sentence</div>
+      <div style="font-size:12px;color:#666;margin-bottom:6px">Two independent clauses joined by a coordinating conjunction.</div>
+      <div style="font-size:13px;font-style:italic;color:#26215C;background:#F2FBF7;padding:7px 10px;border-radius:6px">"She studies hard, <strong>and</strong> she scores well."</div>
+    </div>
+    <div class="card card-a">
+      <div class="ex-label amber">Complex Sentence</div>
+      <div style="font-size:12px;color:#666;margin-bottom:6px">One independent + one dependent clause.</div>
+      <div style="font-size:13px;font-style:italic;color:#26215C;background:#FFFBF3;padding:7px 10px;border-radius:6px">"<strong>Although</strong> it rained, we played football."</div>
+    </div>
+  </div>
+  <div class="formula-box" style="margin-top:12px">
+    <div class="formula-title">FANBOYS — The 7 Coordinating Conjunctions</div>
+    <div class="fanboys">
+      <div class="fboy">For</div><div class="fboy">And</div><div class="fboy">Nor</div><div class="fboy">But</div><div class="fboy">Or</div><div class="fboy">Yet</div><div class="fboy">So</div>
+    </div>
+  </div>
+</div>
+
+<!-- Active & Passive -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#BA7517"></div><div class="section-title">B. Active vs Passive Voice</div></div>
+  <div class="grid2">
+    <div class="card card-g">
+      <div class="ex-label green">Active Voice</div>
+      <div style="font-size:12px;color:#666;margin-bottom:8px">Subject performs the action</div>
+      <div class="formula-box green">
+        <div class="formula-title" style="color:#3B6D11">Formula</div>
+        Subject + Verb + Object
+      </div>
+      <div style="font-size:13px;margin-top:8px;font-style:italic;background:#F4FBF0;padding:7px 10px;border-radius:6px">"Riya <strong>wrote</strong> the letter."</div>
+    </div>
+    <div class="card card-a">
+      <div class="ex-label amber">Passive Voice</div>
+      <div style="font-size:12px;color:#666;margin-bottom:8px">Object receives the action</div>
+      <div class="formula-box amber">
+        <div class="formula-title" style="color:#BA7517">Formula</div>
+        Object + be verb + V3 + by + Subject
+      </div>
+      <div style="font-size:13px;margin-top:8px;font-style:italic;background:#FFFBF3;padding:7px 10px;border-radius:6px">"The letter <strong>was written</strong> by Riya."</div>
+    </div>
+  </div>
+
+  <div class="star-box">
+    <div class="star-title">★ Most Important Active → Passive Conversions</div>
+    <div class="vocab-pair">
+      <span style="color:#666;font-size:12px;min-width:230px">He wrote a letter.</span>
+      <span class="arrow">→</span>
+      <span style="font-weight:600;font-size:12px">A letter was written by him.</span>
+    </div>
+    <div class="vocab-pair">
+      <span style="color:#666;font-size:12px;min-width:230px">She is reading a book.</span>
+      <span class="arrow">→</span>
+      <span style="font-weight:600;font-size:12px">A book is being read by her.</span>
+    </div>
+    <div class="vocab-pair">
+      <span style="color:#666;font-size:12px;min-width:230px">They will complete the project.</span>
+      <span class="arrow">→</span>
+      <span style="font-weight:600;font-size:12px">The project will be completed by them.</span>
+    </div>
+  </div>
+</div>
+
+<!-- Narration -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#BA7517"></div><div class="section-title">C. Direct to Indirect Narration</div></div>
+  <div class="grid2">
+    <div class="card card-p">
+      <div class="ex-label">Tense Shifts</div>
+      <div class="rule-row"><span class="rule-from">Present Simple</span><span class="chevron">›</span><span class="rule-to">Past Simple</span></div>
+      <div class="rule-row"><span class="rule-from">Present Perfect</span><span class="chevron">›</span><span class="rule-to">Past Perfect</span></div>
+      <div class="rule-row"><span class="rule-from">Will</span><span class="chevron">›</span><span class="rule-to">Would</span></div>
+      <div class="rule-row"><span class="rule-from">Can</span><span class="chevron">›</span><span class="rule-to">Could</span></div>
+      <div class="rule-row"><span class="rule-from">May</span><span class="chevron">›</span><span class="rule-to">Might</span></div>
+    </div>
+    <div class="card card-t">
+      <div class="ex-label teal">Time & Place Shifts</div>
+      <div class="rule-row"><span class="rule-from">Today</span><span class="chevron">›</span><span class="rule-to">That day</span></div>
+      <div class="rule-row"><span class="rule-from">Tomorrow</span><span class="chevron">›</span><span class="rule-to">The next day</span></div>
+      <div class="rule-row"><span class="rule-from">Yesterday</span><span class="chevron">›</span><span class="rule-to">The previous day</span></div>
+      <div class="rule-row"><span class="rule-from">This</span><span class="chevron">›</span><span class="rule-to">That</span></div>
+      <div class="rule-row"><span class="rule-from">These</span><span class="chevron">›</span><span class="rule-to">Those</span></div>
+    </div>
+  </div>
+
+  <div class="star-box">
+    <div class="star-title">★ Key Narration Examples</div>
+    <div class="vocab-pair">
+      <span style="color:#666;font-size:12px;min-width:240px">He said, "I am tired."</span>
+      <span class="arrow">→</span>
+      <span style="font-weight:600;font-size:12px">He said that he was tired.</span>
+    </div>
+    <div class="vocab-pair">
+      <span style="color:#666;font-size:12px;min-width:240px">She said, "I have finished my work."</span>
+      <span class="arrow">→</span>
+      <span style="font-weight:600;font-size:12px">She said that she had finished her work.</span>
+    </div>
+    <div class="vocab-pair">
+      <span style="color:#666;font-size:12px;min-width:240px">The teacher said, "Work hard."</span>
+      <span class="arrow">→</span>
+      <span style="font-weight:600;font-size:12px">The teacher advised the students to work hard.</span>
+    </div>
+  </div>
+</div>
+
+<!-- Punctuation -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#BA7517"></div><div class="section-title">D. Punctuation Guide</div></div>
+  <div class="table-wrap">
+    <table>
+      <tr><th>Mark</th><th>Name</th><th>When to Use</th><th>Example</th></tr>
+      <tr><td style="font-size:20px;font-weight:700;color:#534AB7">.</td><td>Period</td><td>Ends a statement</td><td>She is here.</td></tr>
+      <tr><td style="font-size:20px;font-weight:700;color:#534AB7">,</td><td>Comma</td><td>Separates items; after intro phrases</td><td>Red, blue, and green.</td></tr>
+      <tr><td style="font-size:20px;font-weight:700;color:#534AB7">?</td><td>Question Mark</td><td>Ends a question</td><td>How are you?</td></tr>
+      <tr><td style="font-size:20px;font-weight:700;color:#534AB7">!</td><td>Exclamation</td><td>Shows strong emotion</td><td>What a day!</td></tr>
+      <tr><td style="font-size:20px;font-weight:700;color:#534AB7">:</td><td>Colon</td><td>Introduces a list or explanation</td><td>Bring these: pen, book.</td></tr>
+      <tr><td style="font-size:20px;font-weight:700;color:#534AB7">" "</td><td>Quotation Marks</td><td>Direct speech</td><td>He said, "Hello."</td></tr>
+      <tr><td style="font-size:20px;font-weight:700;color:#534AB7">'</td><td>Apostrophe</td><td>Possession or contractions</td><td>It's / Riya's book</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- Sentence Transformation -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#BA7517"></div><div class="section-title">E. Sentence Transformations</div></div>
+  <div class="card card-p" style="margin-bottom:10px">
+    <div class="ex-label">Simple → Compound</div>
+    <div class="example-box">
+      <span style="color:#666">Because of his illness, he stayed home.</span><br>
+      <span style="color:#534AB7;font-size:11px;font-weight:700;margin:4px 0;display:block">▼ COMPOUND</span>
+      <span class="correct">He was ill, <strong>so</strong> he stayed home.</span>
+    </div>
+  </div>
+  <div class="card card-t">
+    <div class="ex-label teal">Compound → Complex</div>
+    <div class="example-box">
+      <span style="color:#666">She worked hard, so she passed.</span><br>
+      <span style="color:#0F6E56;font-size:11px;font-weight:700;margin:4px 0;display:block">▼ COMPLEX</span>
+      <span class="correct"><strong>Because</strong> she worked hard, she passed.</span>
+    </div>
+  </div>
+</div>
+
+<!-- Cohesion & Coherence -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#BA7517"></div><div class="section-title">F. Coherence & Cohesion</div></div>
+  <div class="grid2">
+    <div class="card card-p">
+      <div class="ex-label">Coherence — Logical Flow</div>
+      <div style="font-size:12px;color:#666;margin-bottom:8px">How ideas are organized</div>
+      <div class="rule-row"><span class="rule-from">Method 1</span><span class="rule-to">Chronological order</span></div>
+      <div class="rule-row"><span class="rule-from">Method 2</span><span class="rule-to">Cause and effect</span></div>
+      <div class="rule-row"><span class="rule-from">Method 3</span><span class="rule-to">General → Specific</span></div>
+      <div class="rule-row"><span class="rule-from">Method 4</span><span class="rule-to">Specific → General</span></div>
+    </div>
+    <div class="card card-t">
+      <div class="ex-label teal">Cohesion — Smooth Connection</div>
+      <div style="font-size:12px;color:#666;margin-bottom:8px">Link sentences smoothly</div>
+      <div class="rule-row"><span class="rule-from">Use pronouns</span><span class="rule-to">he, she, it, they</span></div>
+      <div class="rule-row"><span class="rule-from">Transition words</span><span class="rule-to">However, Therefore</span></div>
+      <div class="rule-row"><span class="rule-from">Repeat key words</span><span class="rule-to">for emphasis</span></div>
+      <div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:4px">
+        <span class="pill pill-t">However</span><span class="pill pill-t">Therefore</span><span class="pill pill-t">Moreover</span><span class="pill pill-t">Finally</span><span class="pill pill-t">Furthermore</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ==================== UNIT 3 ==================== -->
+<div class="unit-header">
+  <div class="unit-badge red">UNIT 3</div>
+  <div class="unit-name">Common Errors</div>
+</div>
+
+<!-- SVA -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#A32D2D"></div><div class="section-title">A. Subject-Verb Agreement</div></div>
+  <div class="table-wrap">
+    <table>
+      <tr><th>Incorrect</th><th>Correct</th><th>Rule</th></tr>
+      <tr><td><span class="wrong">He go to school.</span></td><td><span class="correct">He goes to school.</span></td><td>Singular subject → verb + s</td></tr>
+      <tr><td><span class="wrong">The students is present.</span></td><td><span class="correct">The students are present.</span></td><td>Plural subject → are</td></tr>
+      <tr><td><span class="wrong">Everyone have done it.</span></td><td><span class="correct">Everyone has done it.</span></td><td>Everyone = singular</td></tr>
+    </table>
+  </div>
+  <div class="info-tag">💡 <strong>Tip:</strong> If the subject is singular (he/she/it/one), add -s or -es to the verb. If plural, use the base form.</div>
+</div>
+
+<!-- Articles -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#A32D2D"></div><div class="section-title">B. Articles — A, An, The</div></div>
+  <div class="grid3">
+    <div class="card card-p">
+      <div class="ex-label">A</div>
+      <div style="font-size:12px;color:#666;margin-bottom:6px">Before a <strong>consonant sound</strong></div>
+      <div style="font-size:13px;font-weight:600;line-height:2">A university<br>A book<br>A car<br>A European</div>
+      <div class="info-tag" style="margin-top:8px;font-size:11px">"University" starts with 'yoo' sound (consonant)</div>
+    </div>
+    <div class="card card-t">
+      <div class="ex-label teal">An</div>
+      <div style="font-size:12px;color:#666;margin-bottom:6px">Before a <strong>vowel sound</strong></div>
+      <div style="font-size:13px;font-weight:600;line-height:2">An umbrella<br>An hour<br>An egg<br>An honest man</div>
+      <div class="info-tag" style="margin-top:8px;font-size:11px">"Hour" starts with silent 'h', so vowel sound</div>
+    </div>
+    <div class="card card-a">
+      <div class="ex-label amber">The</div>
+      <div style="font-size:12px;color:#666;margin-bottom:6px">For <strong>specific / unique</strong> nouns</div>
+      <div style="font-size:13px;font-weight:600;line-height:2">The Sun<br>The Ganga<br>The Moon<br>The Himalayas</div>
+    </div>
+  </div>
+</div>
+
+<!-- Prepositions -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#A32D2D"></div><div class="section-title">C. Key Prepositions to Remember</div></div>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+    <span class="pill pill-p">Interested <strong>in</strong></span>
+    <span class="pill pill-p">Good <strong>at</strong></span>
+    <span class="pill pill-p">Afraid <strong>of</strong></span>
+    <span class="pill pill-p">Depend <strong>on</strong></span>
+    <span class="pill pill-p">Proud <strong>of</strong></span>
+    <span class="pill pill-p">Married <strong>to</strong></span>
+    <span class="pill pill-p">Famous <strong>for</strong></span>
+    <span class="pill pill-p">Capable <strong>of</strong></span>
+    <span class="pill pill-p">Responsible <strong>for</strong></span>
+    <span class="pill pill-p">Different <strong>from</strong></span>
+    <span class="pill pill-p">Believe <strong>in</strong></span>
+  </div>
+</div>
+
+<!-- Redundancy & Misplaced Modifier -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#A32D2D"></div><div class="section-title">D. Redundancy, Misplaced Modifiers & Clichés</div></div>
+  <div class="grid2">
+    <div class="card card-r">
+      <div class="ex-label red">Redundancy — Avoid!</div>
+      <div class="table-wrap" style="margin:8px -4px 0">
+        <table>
+          <tr><th>Wrong</th><th>Correct</th></tr>
+          <tr><td><span class="wrong">Repeat again</span></td><td><span class="correct">Repeat</span></td></tr>
+          <tr><td><span class="wrong">Free gift</span></td><td><span class="correct">Gift</span></td></tr>
+          <tr><td><span class="wrong">Advance planning</span></td><td><span class="correct">Planning</span></td></tr>
+          <tr><td><span class="wrong">End result</span></td><td><span class="correct">Result</span></td></tr>
+        </table>
+      </div>
+    </div>
+    <div>
+      <div class="card card-a" style="margin-bottom:10px">
+        <div class="ex-label amber">Misplaced Modifier</div>
+        <div class="example-box" style="background:#FFFBF3">
+          <div class="wrong" style="margin-bottom:4px">She almost drove her kids to school every day.</div>
+          <div class="correct">She drove her kids to school almost every day.</div>
+        </div>
+        <div style="font-size:12px;color:#666;margin-top:6px">Move the modifier close to the word it modifies.</div>
+      </div>
+      <div class="card card-p">
+        <div class="ex-label">Precise Writing</div>
+        <div class="vocab-pair"><span class="wrong">Very big</span><span class="arrow">→</span><span class="correct">Huge</span></div>
+        <div class="vocab-pair"><span class="wrong">Made a decision</span><span class="arrow">→</span><span class="correct">Decided</span></div>
+        <div class="vocab-pair"><span class="wrong">In spite of the fact that</span><span class="arrow">→</span><span class="correct">Although</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ==================== UNIT 4 ==================== -->
+<div class="unit-header">
+  <div class="unit-badge teal">UNIT 4</div>
+  <div class="unit-name">Nature of Sensible Writing</div>
+</div>
+
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#0F6E56"></div><div class="section-title">Types of Writing Functions</div></div>
+  <div class="grid2">
+    <div class="card card-p">
+      <div class="ex-label">Describing</div>
+      <div style="font-size:12px;color:#666;margin-bottom:6px">Explain appearance or characteristics</div>
+      <div style="font-size:13px;font-style:italic;background:#F7F5FE;padding:7px 10px;border-radius:6px">"The library is spacious and well organized."</div>
+    </div>
+    <div class="card card-t">
+      <div class="ex-label teal">Defining</div>
+      <div style="font-size:12px;color:#666;margin-bottom:6px">Explain the meaning of a term clearly</div>
+      <div style="font-size:13px;font-style:italic;background:#F2FBF7;padding:7px 10px;border-radius:6px">"AI is the simulation of human intelligence by machines."</div>
+    </div>
+    <div class="card card-a">
+      <div class="ex-label amber">Classifying</div>
+      <div style="font-size:12px;color:#666;margin-bottom:6px">Group into categories</div>
+      <div style="font-size:13px;font-style:italic;background:#FFFBF3;padding:7px 10px;border-radius:6px">"Computers are classified into analog, digital, and hybrid."</div>
+    </div>
+    <div class="card card-g">
+      <div class="ex-label green">Giving Examples</div>
+      <div style="font-size:12px;color:#666;margin-bottom:6px">Signal phrases to use:</div>
+      <div style="display:flex;flex-wrap:wrap;gap:5px">
+        <span class="pill pill-g">For example</span><span class="pill pill-g">For instance</span><span class="pill pill-g">Such as</span><span class="pill pill-g">Namely</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#0F6E56"></div><div class="section-title">Introduction & Conclusion Structure</div></div>
+  <div class="grid2">
+    <div class="card card-t">
+      <div class="ex-label teal">Introduction Must Include</div>
+      <div class="rule-row"><span class="rule-from" style="min-width:80px">Topic</span><span class="rule-to">What you are writing about</span></div>
+      <div class="rule-row"><span class="rule-from" style="min-width:80px">Background</span><span class="rule-to">Context or history</span></div>
+      <div class="rule-row"><span class="rule-from" style="min-width:80px">Purpose</span><span class="rule-to">Why it matters</span></div>
+    </div>
+    <div class="card card-r">
+      <div class="ex-label red">Conclusion Must Include</div>
+      <div class="rule-row"><span class="rule-from" style="min-width:80px">Summary</span><span class="rule-to">Recap main points</span></div>
+      <div class="rule-row"><span class="rule-from" style="min-width:80px">Final opinion</span><span class="rule-to">Your standpoint</span></div>
+      <div class="rule-row"><span class="rule-from" style="min-width:80px">Recommendation</span><span class="rule-to">What should happen</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ==================== UNIT 5 ==================== -->
+<div class="unit-header">
+  <div class="unit-badge green">UNIT 5</div>
+  <div class="unit-name">Writing Practice & Formats</div>
+</div>
+
+<!-- Essay Format -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#3B6D11"></div><div class="section-title">A. 10-Mark Essay Format (5 Paragraphs)</div></div>
+  <div class="card">
+    <div class="step-row">
+      <div class="step-circle" style="background:#534AB7">1</div>
+      <div>
+        <div class="step-title">Introduction</div>
+        <div class="step-sub">Topic background + purpose statement · 40–50 words. Hook the reader, define the topic.</div>
+      </div>
+    </div>
+    <div class="step-row">
+      <div class="step-circle" style="background:#3B6D11">2</div>
+      <div>
+        <div class="step-title">Body Paragraph 1 — Advantages / Main Arguments</div>
+        <div class="step-sub">Present the strongest arguments or benefits with supporting detail.</div>
+      </div>
+    </div>
+    <div class="step-row">
+      <div class="step-circle" style="background:#BA7517">3</div>
+      <div>
+        <div class="step-title">Body Paragraph 2 — Disadvantages / Further Explanation</div>
+        <div class="step-sub">Counter-arguments, drawbacks, or deeper analysis of the topic.</div>
+      </div>
+    </div>
+    <div class="step-row">
+      <div class="step-circle" style="background:#0F6E56">4</div>
+      <div>
+        <div class="step-title">Body Paragraph 3 — Real-World Examples</div>
+        <div class="step-sub">Use specific cases, data, or stories to support your arguments.</div>
+      </div>
+    </div>
+    <div class="step-row">
+      <div class="step-circle" style="background:#791F1F">5</div>
+      <div>
+        <div class="step-title">Conclusion — Summary + Suggestion</div>
+        <div class="step-sub">Restate main points. Share final opinion or recommendation. No new ideas.</div>
+      </div>
+    </div>
+    <div class="info-tag">📝 Word limit: 250–400 words &nbsp;|&nbsp; Common Topics: AI · Climate Change · Digital India · Women Empowerment · Social Media · Online Education</div>
+  </div>
+</div>
+
+<!-- Précis Writing -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#3B6D11"></div><div class="section-title">B. Précis Writing Rules</div></div>
+  <div class="card card-g">
+    <div class="grid2">
+      <div class="rule-row"><span style="background:#EAF3DE;color:#3B6D11;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:700;margin-right:8px;flex-shrink:0">1</span>Read the passage carefully (at least twice)</div>
+      <div class="rule-row"><span style="background:#EAF3DE;color:#3B6D11;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:700;margin-right:8px;flex-shrink:0">2</span>Identify only the main ideas</div>
+      <div class="rule-row"><span style="background:#EAF3DE;color:#3B6D11;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:700;margin-right:8px;flex-shrink:0">3</span>Remove all unnecessary details and examples</div>
+      <div class="rule-row"><span style="background:#EAF3DE;color:#3B6D11;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:700;margin-right:8px;flex-shrink:0">4</span>Write in exactly ⅓ of the original length</div>
+      <div class="rule-row"><span style="background:#EAF3DE;color:#3B6D11;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:700;margin-right:8px;flex-shrink:0">5</span>Give a short, suitable title to your précis</div>
+      <div class="rule-row" style="border:none"><span style="background:#EAF3DE;color:#3B6D11;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:700;margin-right:8px;flex-shrink:0">6</span>Write entirely in your own words</div>
+    </div>
+  </div>
+</div>
+
+<!-- Document Formats -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#3B6D11"></div><div class="section-title">C. Document Formats at a Glance</div></div>
+  <div class="grid2">
+    <div class="card card-p">
+      <div class="ex-label">Business Letter</div>
+      <div style="font-size:12px;line-height:2;color:#444;font-family:monospace">
+        Sender's Address<br>Date<br>Receiver's Address<br><strong>Subject: ___</strong><br>Salutation (Dear Sir/Madam,)<br>Body — 3 paragraphs<br>Closing (Yours faithfully,)<br>Signature + Name
+      </div>
+    </div>
+    <div class="card card-t">
+      <div class="ex-label teal">Cover Letter</div>
+      <div style="font-size:12px;line-height:2;color:#444;font-family:monospace">
+        Your Address + Date<br>Employer's Address<br><strong>Subject: ___</strong><br>Salutation<br>Intro (who you are)<br>Skills & qualifications<br>Why you fit the role<br>Closing + Signature
+      </div>
+    </div>
+    <div class="card card-a">
+      <div class="ex-label amber">CV / Résumé</div>
+      <div style="font-size:12px;line-height:2;color:#444;font-family:monospace">
+        Name · Phone · Email<br>Career Objective<br>Education<br>Skills<br>Projects<br>Achievements<br>Languages<br>Declaration + Signature
+      </div>
+    </div>
+    <div class="card card-b">
+      <div class="ex-label">Email Format</div>
+      <div style="font-size:12px;line-height:2;color:#444;font-family:monospace">
+        To: / CC: / BCC:<br><strong>Subject: ___</strong><br>Greeting (Dear ___,)<br>Body (purpose + details)<br>Closing (Regards, / Thanks,)<br>Your Name / Signature
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Comprehension -->
+<div class="section">
+  <div class="section-head"><div class="dot" style="background:#3B6D11"></div><div class="section-title">D. Comprehension — How to Attempt</div></div>
+  <div class="card card-g">
+    <div class="step-row"><div class="step-circle" style="background:#3B6D11;width:26px;height:26px;font-size:11px">1</div><div><div class="step-title" style="font-size:13px">Read the passage twice</div><div class="step-sub">First reading for general idea. Second for detail.</div></div></div>
+    <div class="step-row"><div class="step-circle" style="background:#3B6D11;width:26px;height:26px;font-size:11px">2</div><div><div class="step-title" style="font-size:13px">Understand the main idea</div><div class="step-sub">Identify what the passage is about before answering.</div></div></div>
+    <div class="step-row"><div class="step-circle" style="background:#3B6D11;width:26px;height:26px;font-size:11px">3</div><div><div class="step-title" style="font-size:13px">Answer only from the passage</div><div class="step-sub">Don't add outside information.</div></div></div>
+    <div class="step-row" style="border:none"><div class="step-circle" style="background:#3B6D11;width:26px;height:26px;font-size:11px">4</div><div><div class="step-title" style="font-size:13px">Write in your own words</div><div class="step-sub">Paraphrase, don't just copy sentences from the passage.</div></div></div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- LAST NIGHT CHECKLIST -->
+<div class="unit-header">
+  <div class="unit-badge green">NIGHT BEFORE</div>
+  <div class="unit-name">Last-Minute Revision Checklist</div>
+</div>
+
+<div class="highlight-bar">
+  <div class="hl-title">Tick every topic before you sleep on Wednesday night ✓</div>
+  <ul class="checklist">
+    <li>Word formation (Compounding, Clipping, Blending, Back-formation)</li>
+    <li>Prefixes & suffixes with examples</li>
+    <li>Synonyms & antonyms (5 pairs each)</li>
+    <li>Sentence types — Simple, Compound, Complex</li>
+    <li>Active & passive voice + 3 examples</li>
+    <li>Direct & indirect narration rules</li>
+    <li>Subject-verb agreement rules</li>
+    <li>Articles — A, An, The (with vowel/consonant sound)</li>
+    <li>Key prepositions (all 11)</li>
+    <li>Punctuation marks and their uses</li>
+    <li>Cohesion & coherence — transition words</li>
+    <li>Précis writing rules (6 steps)</li>
+    <li>Business letter format</li>
+    <li>Cover letter format</li>
+    <li>CV & email format</li>
+    <li>Essay format — 5 paragraphs, 250–400 words</li>
+  </ul>
+</div>
+
+<div class="footer-note">
+  <p>🎯 Practice one complete previous-year paper under timed exam conditions before Thursday. You've got this!</p>
+</div>
+
+</div>
+</body>
+</html>
